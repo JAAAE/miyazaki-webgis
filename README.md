@@ -31,8 +31,8 @@ miyazaki-webgis/
     ├── build_webgis.js         # 讀取 data/ 並建置 index.html
     ├── validate_webgis.js      # 驗證 index.html 語法、坐標範圍與資料完整性
     ├── fetch_osrm_routes.js    # 向 OSRM 重新抓取 4 日實際道路軌跡
-    ├── fetch_yt.js             # 增量擷取並自動去重分類宮崎 YouTube 影片資料
-    └── fetch_web_guides.js     # 增量擷取宮崎旅遊、購物、伴手禮網頁情報
+    ├── fetch_yt.js             # 擷取並自動去重分類宮崎 YouTube 影片資料
+    └── fetch_web_guides.js     # 擷取宮崎旅遊、購物、伴手禮網頁情報
 ```
 
 ## 本地開發與測試（可選）
