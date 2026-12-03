@@ -583,7 +583,8 @@
       "宮崎 美食 推薦",
       "宮崎 旅遊 2025",
       "宮崎 4天3夜 行程",
-      "青島神社 日南海岸 旅遊"
+      "青島神社 日南海岸 旅遊",
+      "宮崎 購物 逛街"
     ],
     "tags": [
       "aoshima",
@@ -594,7 +595,8 @@
       "karamen",
       "hotel",
       "drive",
-      "nichinan"
+      "nichinan",
+      "shopping"
     ]
   },
   {
@@ -6606,10 +6608,12 @@
       "宮崎 伴手禮 必買",
       "宮崎 購物 逛街",
       "宮崎 紀念品 土產",
-      "宮崎 機場 伴手禮"
+      "宮崎 機場 伴手禮",
+      "宮崎 起司饅頭 甜點 伴手禮"
     ],
     "tags": [
-      "shopping"
+      "shopping",
+      "karamen"
     ]
   },
   {
@@ -6748,7 +6752,8 @@
     "length": "18:00",
     "published": "4 年前",
     "queries": [
-      "宮崎 AEON MALL 購物"
+      "宮崎 AEON MALL 購物",
+      "宮崎 購物 逛街"
     ],
     "tags": [
       "shopping"
@@ -6927,7 +6932,8 @@
     "length": "7:43",
     "published": "6 個月前",
     "queries": [
-      "宮崎車站 AMU PLAZA 逛街"
+      "宮崎車站 AMU PLAZA 逛街",
+      "宮崎 購物 逛街"
     ],
     "tags": [
       "shopping",
@@ -7291,7 +7297,8 @@
       "宮崎 お土産 おすすめ",
       "宮崎 紀念品 土產",
       "宮崎空港 お土産 グルメ",
-      "宮崎 機場 伴手禮"
+      "宮崎 機場 伴手禮",
+      "宮崎 お土産 ランキング"
     ],
     "tags": [
       "shopping",
@@ -12711,5 +12718,92 @@
       "Miyazaki Japan travel vlog"
     ],
     "tags": []
+  },
+  {
+    "id": "dE6pAJJPvb8",
+    "title": "イオンモール宮崎閉店後",
+    "channel": "なの",
+    "views": "觀看次數：1次",
+    "length": "0:49",
+    "published": "1 小時前",
+    "queries": [
+      "宮崎 AEON MALL 購物",
+      "宮崎 ショッピング モール"
+    ],
+    "tags": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "-sXgPnvoPRY",
+    "title": "Family Vlog | アミュプラザみやざきへお買い物／宮崎市 AmuPlaza Miyazaki 4K",
+    "channel": "Hideo Takehara",
+    "views": "觀看次數：361次",
+    "length": "1:35",
+    "published": "5 年前",
+    "queries": [
+      "宮崎車站 AMU PLAZA 逛街"
+    ],
+    "tags": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "SlN2gIdGz2Y",
+    "title": "レモニカ イオンモール宮崎 宮崎県ベイエリア初出店 4月29日オープン！［SDUMS］",
+    "channel": "SDUMS media Japan",
+    "views": "觀看次數：107次",
+    "length": "0:56",
+    "published": "4 年前",
+    "queries": [
+      "宮崎 ショッピング モール"
+    ],
+    "tags": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "mPRp4UyZdJk",
+    "title": "クリスマスも年末年始も！『イオン都城ショッピングセンター』　2025年12月23日（火）「4時どき！」",
+    "channel": "【公式】UMKテレビ宮崎",
+    "views": "觀看次數：946次",
+    "length": "6:42",
+    "published": "10 個月前",
+    "queries": [
+      "宮崎 ショッピング モール"
+    ],
+    "tags": [
+      "shopping",
+      "west_kirishima"
+    ]
+  },
+  {
+    "id": "SehABji4-9E",
+    "title": "【宮崎新店舗巡り】『今､話題のあの場所に新店舗』『全国で大人気のあのスイーツ店が宮崎初出店』『大型犬のいるお店』",
+    "channel": "早川伸吾の 一番乗りちゃんねる",
+    "views": "觀看次數：11,909次",
+    "length": "5:40",
+    "published": "8 個月前",
+    "queries": [
+      "宮崎 ショッピング モール"
+    ],
+    "tags": [
+      "shopping",
+      "karamen"
+    ]
+  },
+  {
+    "id": "foYLN5yP6wc",
+    "title": "イオンモール宮崎 6月のお得な注目イベント♪　2024年6月18日（火）「4時どき！」",
+    "channel": "【公式】UMKテレビ宮崎",
+    "views": "觀看次數：2,951次",
+    "length": "5:00",
+    "published": "2 年前",
+    "queries": [
+      "宮崎 ショッピング モール"
+    ],
+    "tags": [
+      "shopping"
+    ]
   }
 ]
