@@ -106,7 +106,8 @@
       "宮崎 旅遊 2026",
       "宮崎 自由行 攻略",
       "宮崎 自駕 旅遊",
-      "宮崎 美食 推薦"
+      "宮崎 美食 推薦",
+      "宮崎 4天3夜 行程"
     ],
     "tags": [
       "karamen",
@@ -131,7 +132,8 @@
       "宮崎 購物 逛街",
       "宮崎 旅遊 2025",
       "宮崎 自由行 攻略",
-      "宮崎 自駕 旅遊"
+      "宮崎 自駕 旅遊",
+      "宮崎 旅遊 2026"
     ],
     "tags": [
       "aoshima",
@@ -294,7 +296,8 @@
       "宮崎 4天3夜",
       "宮崎 旅遊 2025",
       "宮崎 自由行 攻略",
-      "宮崎 4天3夜 行程"
+      "宮崎 4天3夜 行程",
+      "宮崎 旅遊 2026"
     ],
     "tags": [
       "hyuga",
@@ -444,7 +447,8 @@
       "宮崎 購物 逛街",
       "宮崎車站 AMU PLAZA 逛街",
       "宮崎 自由行 攻略",
-      "宮崎 旅遊 2026"
+      "宮崎 旅遊 2026",
+      "宮崎 4天3夜 行程"
     ],
     "tags": [
       "drive",
@@ -3072,11 +3076,13 @@
     "queries": [
       "宮崎 観光 おすすめ",
       "宮崎 グルメ ランチ",
-      "宮崎 観光 2025 おすすめ"
+      "宮崎 観光 2025 おすすめ",
+      "宮崎空港 お土産 グルメ"
     ],
     "tags": [
       "karamen",
-      "drive"
+      "drive",
+      "shopping"
     ]
   },
   {
@@ -6609,7 +6615,8 @@
       "宮崎 購物 逛街",
       "宮崎 紀念品 土產",
       "宮崎 機場 伴手禮",
-      "宮崎 起司饅頭 甜點 伴手禮"
+      "宮崎 起司饅頭 甜點 伴手禮",
+      "Miyazaki shopping souvenirs Japan"
     ],
     "tags": [
       "shopping",
@@ -7280,10 +7287,13 @@
     "published": "9 個月前",
     "queries": [
       "宮崎 お土産 おすすめ",
-      "宮崎 お土産 ランキング"
+      "宮崎 お土産 ランキング",
+      "高千穂 お土産 グルメ"
     ],
     "tags": [
-      "shopping"
+      "shopping",
+      "takachiho",
+      "karamen"
     ]
   },
   {
@@ -7731,10 +7741,12 @@
     "queries": [
       "宮崎 お土産 おすすめ",
       "宮崎 お土産 ランキング",
-      "宮崎 紀念品 土產"
+      "宮崎 紀念品 土產",
+      "宮崎空港 お土産 グルメ"
     ],
     "tags": [
-      "shopping"
+      "shopping",
+      "karamen"
     ]
   },
   {
@@ -8215,10 +8227,12 @@
     "published": "2 年前",
     "queries": [
       "宮崎 ショッピング モール",
-      "宮崎 機場 伴手禮"
+      "宮崎 機場 伴手禮",
+      "宮崎空港 お土産 グルメ"
     ],
     "tags": [
-      "shopping"
+      "shopping",
+      "karamen"
     ]
   },
   {
@@ -9009,7 +9023,8 @@
     "length": "1:04:08",
     "published": "4 週前",
     "queries": [
-      "宮崎 旅遊 2026"
+      "宮崎 旅遊 2026",
+      "宮崎 旅遊 2025"
     ],
     "tags": [
       "takachiho",
@@ -11147,9 +11162,12 @@
     "length": "8:08",
     "published": "5 個月前",
     "queries": [
-      "Miyazaki Japan travel vlog"
+      "Miyazaki Japan travel vlog",
+      "Miyazaki shopping souvenirs Japan"
     ],
-    "tags": []
+    "tags": [
+      "shopping"
+    ]
   },
   {
     "id": "XWTLbn0OZhM",
@@ -12805,5 +12823,167 @@
     "tags": [
       "shopping"
     ]
+  },
+  {
+    "id": "hVbMcZwKvm4",
+    "title": "【延岡市】最高にウマイ外せないグルメ/宮崎空港おすすめ土産ご紹介♡",
+    "channel": "みさんぽ",
+    "views": "觀看次數：1,907次",
+    "length": "10:39",
+    "published": "6 天前",
+    "queries": [
+      "宮崎空港 お土産 グルメ"
+    ],
+    "tags": [
+      "shopping",
+      "hyuga",
+      "karamen"
+    ]
+  },
+  {
+    "id": "vCJEBpm-tuA",
+    "title": "【LIVE配信】宮崎空港　現在の状況　＃MRTニュース　＃宮崎　 #宮崎県　#ライブカメラ",
+    "channel": "ＭＲＴ宮崎放送",
+    "views": "觀看次數：96,885次",
+    "length": "",
+    "published": "1 個月前",
+    "queries": [
+      "宮崎空港 お土産 グルメ"
+    ],
+    "tags": [
+      "shopping",
+      "karamen"
+    ]
+  },
+  {
+    "id": "mDHOuag-GL0",
+    "title": "宮崎空港で寿司を食べる【ピントは地獄】",
+    "channel": "徳井video",
+    "views": "觀看次數：392,972次",
+    "length": "20:22",
+    "published": "4 年前",
+    "queries": [
+      "宮崎空港 お土産 グルメ"
+    ],
+    "tags": [
+      "shopping",
+      "karamen"
+    ]
+  },
+  {
+    "id": "5ry3Y24tsy4",
+    "title": "28.霧島たまご牧場のオムライスから高千穂牧場の絶景ソフトクリーム【鹿児島グルメch カゴメシ】",
+    "channel": "カゴメシ【鹿児島グルメ】",
+    "views": "觀看次數：2,118次",
+    "length": "14:10",
+    "published": "3 年前",
+    "queries": [
+      "高千穂 お土産 グルメ"
+    ],
+    "tags": [
+      "shopping",
+      "takachiho",
+      "west_kirishima",
+      "karamen"
+    ]
+  },
+  {
+    "id": "VRhyOa1DdLU",
+    "title": "【宮崎観光】俳優がめぐる！！佐藤信長のみやざき旅！！！第4弾【焼酎篇】",
+    "channel": "みやざきひなたch(みやひなch)",
+    "views": "觀看次數：4,046次",
+    "length": "15:26",
+    "published": "3 年前",
+    "queries": [
+      "宮崎 焼酎 霧島 工場"
+    ],
+    "tags": [
+      "shopping",
+      "west_kirishima"
+    ]
+  },
+  {
+    "id": "NUhpZAWDGoo",
+    "title": "【キャンピングカー夫婦旅】鹿児島・宮崎の霧島旅｜黒霧島好きがついに霧島酒造の工場へ！",
+    "channel": "YU-SUKE69 Life Channel",
+    "views": "觀看次數：24,673次",
+    "length": "44:51",
+    "published": "3 年前",
+    "queries": [
+      "宮崎 焼酎 霧島 工場"
+    ],
+    "tags": [
+      "shopping",
+      "west_kirishima"
+    ]
+  },
+  {
+    "id": "jQXnKlk3Kps",
+    "title": "Japan's Hidden Tropics 🌴 Afternoon in Aoshima, Miyazaki🇯🇵",
+    "channel": "Kazuha in Japan",
+    "views": "觀看次數：84次",
+    "length": "12:36",
+    "published": "4 週前",
+    "queries": [
+      "Miyazaki shopping souvenirs Japan"
+    ],
+    "tags": [
+      "shopping",
+      "aoshima"
+    ]
+  },
+  {
+    "id": "ibSOpNGr3Fc",
+    "title": "MIYAZAKI JAPAN - finding totoro, stamps and hidden gems!",
+    "channel": "rin karinaaaa",
+    "views": "觀看次數：4,198次",
+    "length": "14:54",
+    "published": "1 年前",
+    "queries": [
+      "Miyazaki shopping souvenirs Japan"
+    ],
+    "tags": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "lADaTj9PWvc",
+    "title": "[4K]Walking around Miyazaki City in Miyazaki Japan, November 2022",
+    "channel": "Walking around the World",
+    "views": "觀看次數：19,840次",
+    "length": "30:56",
+    "published": "4 年前",
+    "queries": [
+      "Miyazaki shopping souvenirs Japan"
+    ],
+    "tags": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "TB0Wek369q8",
+    "title": "Miyazaki street food",
+    "channel": "World Street Foods",
+    "views": "觀看次數：1次",
+    "length": "15:59",
+    "published": "1 天前",
+    "queries": [
+      "Miyazaki food tour street food"
+    ],
+    "tags": [
+      "karamen"
+    ]
+  },
+  {
+    "id": "k2e1r5_jUzM",
+    "title": "2025/10/23~27￼佐賀武雄.￼宮崎旅遊",
+    "channel": "李清棋",
+    "views": "觀看次數：13次",
+    "length": "14:58",
+    "published": "3 個月前",
+    "queries": [
+      "宮崎 旅遊 2025"
+    ],
+    "tags": []
   }
 ]
