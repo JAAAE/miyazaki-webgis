@@ -58,7 +58,7 @@ jobs:
           TODAY=$(TZ=Asia/Taipei date +%Y-%m-%d)
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/yt_videos_clean.json data/web_guides.json index.html miyazaki_youtube_blog_guide.pdf
+          git add data/yt_videos_clean.json data/web_guides.json data/itinerary_weights.json index.html miyazaki_youtube_blog_guide.pdf
           git commit -m "chore(daily): ${TODAY} cloud update (YT ${YT_COUNT}, Web ${WEB_COUNT}, PDF)"
           git pull --rebase origin main
           git push origin main

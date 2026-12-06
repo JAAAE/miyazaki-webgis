@@ -1,5 +1,6 @@
 const fs = require('fs');
 const path = require('path');
+const { computeDynamicWeights } = require('./compute_weights');
 
 const rootDir = path.resolve(__dirname, '..');
 const dataDir = path.join(rootDir, 'data');
@@ -369,6 +370,26 @@ const SOUVENIRS = [
   { id: 'sv-12', name: '都城燒酎黑陶壺（黒ぢょか）＆ 都城大弓開運小物', area: '都城市', cat: '酒器民藝', price: '¥1,200～¥5,500', targetKind: 'shop', targetId: 's-8', targetLabel: '道の駅都城 NiQLL / 霧島酒造', desc: '溫酒專用黑陶壺「黒ぢょか」、手作陶杯與日本九成產地都城大弓破魔小物。' }
 ];
 
+// Auto-calibrate default itinerary weights, stay durations, time windows & recommendation rankings from daily YT + Web corpus
+const weightedBundle = computeDynamicWeights({
+  pois,
+  foodSpots: FOOD_SPOTS,
+  shopSpots: SHOP_SPOTS,
+  specialties: SPECIALTIES,
+  souvenirs: SOUVENIRS,
+  videos,
+  webGuides,
+  osrmRoutes,
+  lastUpdated,
+  dataDir
+});
+const WEIGHTED_POIS = weightedBundle.pois;
+const RANKED_FOOD = weightedBundle.foodSpots;
+const RANKED_SHOP = weightedBundle.shopSpots;
+const RANKED_SPEC = weightedBundle.specialties;
+const RANKED_SOUV = weightedBundle.souvenirs;
+const BUZZ_META = weightedBundle.buzzMeta;
+
 // Embed REAL OSRM Road-Network Polylines & Real Driving Totals
 const dayRoutes = {
   1: { name: 'Day 01｜縣央宮崎・西都原 ➔ 縣北沿海（日向市・延岡）', color: '#2563EB', distKm: osrmRoutes[1].distKm, driveMin: osrmRoutes[1].driveMin, coords: osrmRoutes[1].coords },
@@ -585,6 +606,39 @@ const html = `<!DOCTYPE html>
     }
     .cpb-btn.primary { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
     .cpb-btn:hover { opacity: 0.9; }
+
+    /* Daily Buzz Auto-Weighting Strip & Badges */
+    .buzz-strip {
+      background: linear-gradient(135deg, #F8FAFC 0%, #EFF6FF 100%);
+      border: 1px solid #DBEAFE; border-left: 3px solid var(--accent);
+      border-radius: 8px; padding: 8px 10px; margin-bottom: 9px; font-size: 10.4px; color: var(--ink);
+    }
+    .buzz-strip-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; font-weight: 700; color: #1E3A8A; }
+    .buzz-strip-sub { font-size: 9.8px; color: var(--ink-soft); margin-top: 2px; line-height: 1.4; }
+    .buzz-pills { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+    .buzz-pill {
+      font-size: 9.6px; font-weight: 600; padding: 2px 7px; border-radius: 99px;
+      background: #FFFFFF; border: 1px solid #BFDBFE; color: #1D4ED8;
+      cursor: pointer; font-family: inherit; transition: all 0.14s;
+    }
+    .buzz-pill:hover { background: var(--accent); color: #FFFFFF; border-color: var(--accent); }
+    .weight-chip {
+      background: #EFF6FF; border: 1px solid #BFDBFE; color: #1D4ED8;
+      border-radius: 4px; padding: 1px 5px; font-size: 9.5px; font-weight: 700; font-variant-numeric: tabular-nums;
+    }
+    .weight-chip.up { background: #ECFDF5; border-color: #A7F3D0; color: #047857; }
+    .weight-chip.down { background: #FFFBEB; border-color: #FDE68A; color: #B45309; }
+    .rank-chip {
+      background: #FEF2F2; border: 1px solid #FECACA; color: #B91C1C;
+      border-radius: 4px; padding: 1px 5px; font-size: 9.5px; font-weight: 700; font-variant-numeric: tabular-nums;
+    }
+    .wt-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 6px;
+      padding: 5px 4px; border-bottom: 1px solid rgba(226, 232, 240, 0.7);
+      font-size: 10.6px; cursor: pointer;
+    }
+    .wt-row:last-child { border-bottom: none; }
+    .wt-row:hover { background: var(--linen); }
 
     .sb-tabs { display: grid; grid-template-columns: repeat(4, 1fr); border-bottom: 1px solid var(--hairline); background: var(--linen); }
     .sb-tab {
@@ -1355,6 +1409,7 @@ const html = `<!DOCTYPE html>
       <!-- TAB 1: ITINERARY -->
       <div class="tab-pane active" id="tab-itinerary">
         <div class="custom-plan-banner" id="customPlanBanner"></div>
+        <div class="buzz-strip" id="buzzStrip"></div>
         <div class="region-strip">
           <button class="region-chip" onclick="zoomRegion('north_coast')">日向・延岡</button>
           <button class="region-chip" onclick="zoomRegion('north_mountain')">高千穗</button>
@@ -1439,6 +1494,14 @@ const html = `<!DOCTYPE html>
 
         <div class="section-box">
           <div class="section-title">
+            <span>每日聲量權重微調明細</span>
+            <span style="font-size:9.8px;color:var(--ink-muted);font-weight:500">${lastUpdated} 自動校準</span>
+          </div>
+          <div id="weightBreakdownList" style="max-height:220px;overflow-y:auto"></div>
+        </div>
+
+        <div class="section-box">
+          <div class="section-title">
             <span>${compactVideos.length} 部影片聲量排行</span>
             <span style="font-size:10px;color:var(--ink-muted);font-weight:500">點選篩選</span>
           </div>
@@ -1517,18 +1580,19 @@ const html = `<!DOCTYPE html>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <script>
-    const POIS = ${JSON.stringify(pois)};
+    const POIS = ${JSON.stringify(WEIGHTED_POIS)};
     const PARKING_SPOTS = ${JSON.stringify(PARKING_SPOTS)};
-    const FOOD_SPOTS = ${JSON.stringify(FOOD_SPOTS)};
-    const SHOP_SPOTS = ${JSON.stringify(SHOP_SPOTS)};
-    const SPECIALTIES = ${JSON.stringify(SPECIALTIES)};
-    const SOUVENIRS = ${JSON.stringify(SOUVENIRS)};
+    const FOOD_SPOTS = ${JSON.stringify(RANKED_FOOD)};
+    const SHOP_SPOTS = ${JSON.stringify(RANKED_SHOP)};
+    const SPECIALTIES = ${JSON.stringify(RANKED_SPEC)};
+    const SOUVENIRS = ${JSON.stringify(RANKED_SOUV)};
     const DAY_ROUTES = ${JSON.stringify(dayRoutes)};
     const DAY3_STAY_LEG = ${JSON.stringify(day3ToStayLeg)};
     const REGIONS = ${JSON.stringify(REGIONS)};
     const TOPIC_STATS = ${JSON.stringify(topicStats)};
     const YT_VIDEOS = ${JSON.stringify(compactVideos)};
     const WEB_GUIDES = ${JSON.stringify(webGuides)};
+    const BUZZ_META = ${JSON.stringify(BUZZ_META)};
 
     const DAY_COLORS = { 1: '#2563EB', 2: '#059669', 3: '#D97706', 4: '#7C3AED' };
     const CAT_LABELS = { spot: '景點', food: '餐桌', stay: '宿泊', transport: '交通' };
@@ -1738,8 +1802,11 @@ const html = `<!DOCTYPE html>
         const color = DAY_COLORS[p.day] || '#2563EB';
         const vb = buildVideoBlock(p.tag || 'drive');
         if (p.cat !== 'transport') {
+          const buzzRadius = typeof p.buzzScore === 'number'
+            ? Math.round(1500 + ((Math.max(45, p.buzzScore) - 45) / 55) * 6700)
+            : Math.max(1400, Math.min(8200, (vb.count || 12) * 105));
           const c = L.circle([p.lat, p.lng], {
-            radius: Math.max(1400, Math.min(8200, (vb.count || 12) * 105)),
+            radius: buzzRadius,
             color: '#FFFFFF', weight: 1.1, opacity: 0.65, fillColor: color, fillOpacity: 0.16, interactive: false
           }).addTo(heatGroup);
           heatCircles.push(c);
@@ -1750,6 +1817,12 @@ const html = `<!DOCTYPE html>
           iconSize: [28, 28], iconAnchor: [14, 14], popupAnchor: [0, -16]
         });
         const gmapsUrl = \`https://www.google.com/maps/search/?api=1&query=\${p.lat},\${p.lng}\`;
+        const stayDeltaTag = (typeof p.stayDeltaMin === 'number' && p.stayDeltaMin !== 0)
+          ? \`（聲量 \${p.stayDeltaMin > 0 ? '+' : ''}\${p.stayDeltaMin}分）\`
+          : '';
+        const buzzInfoLine = (typeof p.buzzScore === 'number' && p.cat !== 'transport')
+          ? \` · 聲量 \${p.buzzScore}分 (\${Number(p.weight || 1).toFixed(2)}×)\`
+          : '';
         const popupHtml = \`
           <div>
             <div class="pop-head">
@@ -1757,10 +1830,10 @@ const html = `<!DOCTYPE html>
               <span class="park-chip">\${esc(p.parkBadge || 'P 現場停車')}</span>
             </div>
             <div class="pop-title">\${esc(p.name)}</div>
-            <div class="pop-jp">\${esc(p.jp || p.area)}\${p.elev ? ' · 海拔 ' + p.elev + 'm' : ''}\${vb.count ? ' · YT ' + vb.count + '部' : ''}</div>
+            <div class="pop-jp">\${esc(p.jp || p.area)}\${p.elev ? ' · 海拔 ' + p.elev + 'm' : ''}\${buzzInfoLine}</div>
             <div class="pop-grid">
               <div><span>建議時段</span><strong>\${esc(p.time || '彈性安排')}</strong></div>
-              <div><span>停留時間</span><strong>\${esc(p.stay || '60 分鐘')}</strong></div>
+              <div><span>停留時間</span><strong>\${esc(p.stay || '60 分鐘')}\${stayDeltaTag}</strong></div>
               <div><span>自駕 Mapcode（點擊複製）</span><strong class="copyable" onclick="copyText('\${esc(p.mapcode || '')}','Mapcode')">\${esc(p.mapcode || '坐標導航')}</strong></div>
               <div><span>WGS84（點擊複製）</span><strong class="copyable" onclick="copyText('\${p.lat.toFixed(4)},\${p.lng.toFixed(4)}','坐標')">\${p.lat.toFixed(4)}, \${p.lng.toFixed(4)}</strong></div>
             </div>
@@ -2012,8 +2085,53 @@ const html = `<!DOCTYPE html>
       \`;
     }
 
+    function renderBuzzStrip() {
+      const strip = document.getElementById('buzzStrip');
+      if (!strip) return;
+      if (customPlan || !BUZZ_META || !BUZZ_META.topBoosted) {
+        strip.style.display = 'none';
+        return;
+      }
+      strip.style.display = 'block';
+      const pills = BUZZ_META.topBoosted.map(b => {
+        const deltaTxt = b.stayDeltaMin > 0 ? \` +\${b.stayDeltaMin}分\` : \` \${b.weight.toFixed(2)}×\`;
+        const shortName = b.name.split('（')[0].split('・')[0];
+        return \`<button class="buzz-pill" onclick="focusAny('\${b.id}',\${b.lat},\${b.lng},14)" title="聲量 \${b.buzzScore}分 · 權重 \${b.weight.toFixed(2)}×">D\${b.day} \${esc(shortName)}\${deltaTxt}</button>\`;
+      }).join('');
+      strip.innerHTML = \`
+        <div class="buzz-strip-top">
+          <span>每日聲量權重已自動校準（\${esc(BUZZ_META.updatedAt)}）</span>
+          <button class="fit-btn" onclick="switchTab('gis')" style="padding:2px 6px;font-size:9.6px">權重明細</button>
+        </div>
+        <div class="buzz-strip-sub">依據最新 \${BUZZ_META.ytCount} 部 YT 影片與 \${BUZZ_META.webCount} 篇攻略自動微調每日停留時間與推薦排行：</div>
+        <div class="buzz-pills">\${pills}</div>
+      \`;
+    }
+
+    function renderWeightBreakdown() {
+      const box = document.getElementById('weightBreakdownList');
+      if (!box) return;
+      const rows = POIS.filter(p => p.cat !== 'transport').map(p => {
+        const deltaClass = p.stayDeltaMin > 0 ? 'up' : (p.stayDeltaMin < 0 ? 'down' : '');
+        const deltaStr = p.stayDeltaMin > 0 ? \`+\${p.stayDeltaMin}分\` : (p.stayDeltaMin < 0 ? \`\${p.stayDeltaMin}分\` : '維持');
+        return \`
+          <div class="wt-row" onclick="focusAny('\${p.id}',\${p.lat},\${p.lng},14)">
+            <span style="min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">
+              <strong style="color:\${DAY_COLORS[p.day]}">D\${p.day}-\${p.seq}</strong> \${esc(p.name.split('（')[0])}
+            </span>
+            <span style="display:flex;align-items:center;gap:4px;flex-shrink:0">
+              <span class="tag-chip">\${p.buzzScore}分</span>
+              <span class="weight-chip \${deltaClass}">\${Number(p.weight).toFixed(2)}× · \${deltaStr}</span>
+            </span>
+          </div>
+        \`;
+      }).join('');
+      box.innerHTML = rows;
+    }
+
     function renderItinerary(dayFilter = 'all') {
       renderCustomBanner();
+      renderBuzzStrip();
       const container = document.getElementById('itineraryList');
       const activePois = getActivePois();
       const activeRoutes = getActiveRoutes();
@@ -2043,6 +2161,13 @@ const html = `<!DOCTYPE html>
           const vidCount = (VIDEOS_BY_TAG[p.tag] || []).length;
           const origId = p.srcId || p.id;
           const isDone = checkedSet.has(origId);
+          const wtChip = (!customPlan && p.cat !== 'transport' && typeof p.weight === 'number')
+            ? (p.stayDeltaMin > 0
+                ? \`<span class="weight-chip up">權重 \${p.weight.toFixed(2)}× (+\${p.stayDeltaMin}分)</span>\`
+                : (p.stayDeltaMin < 0
+                    ? \`<span class="weight-chip down">權重 \${p.weight.toFixed(2)}× (\${p.stayDeltaMin}分)</span>\`
+                    : \`<span class="weight-chip">聲量 \${p.buzzScore}分</span>\`))
+            : '';
           html += \`
             <div class="poi-card \${!customPlan && isDone ? 'checked' : ''}" id="card-\${p.id}" onclick="focusAny('\${p.id}', \${p.lat}, \${p.lng}, 14)">
               <div class="poi-top">
@@ -2056,6 +2181,7 @@ const html = `<!DOCTYPE html>
                     <span class="area-chip">\${esc(p.area)}</span>
                     <span class="tag-chip">\${esc(p.time)}</span>
                     <span class="park-chip">\${esc(p.parkBadge)}</span>
+                    \${wtChip}
                     \${vidCount ? \`<span class="yt-chip">YT \${vidCount}部</span>\` : ''}
                   </div>
                 </div>
@@ -2101,7 +2227,8 @@ const html = `<!DOCTYPE html>
           </div>
         \`).join('');
       } else if (sub === 'food') {
-        el.innerHTML = FOOD_SPOTS.map((f, i) => {
+        const rankNote = \`<div class="customs-note"><strong>聲量自動排序：</strong>已依最新 \${YT_VIDEOS.length} 部 YT 影片與 \${WEB_GUIDES.length} 篇攻略討論熱度自動排序。</div>\`;
+        el.innerHTML = rankNote + FOOD_SPOTS.map((f, i) => {
           const isDone = checkedSet.has(f.id);
           return \`
             <div class="poi-card \${isDone ? 'checked' : ''}" id="card-\${f.id}" onclick="ensureLayerAndFocus('food', '\${f.id}', \${f.lat}, \${f.lng}, 16)">
@@ -2114,6 +2241,7 @@ const html = `<!DOCTYPE html>
                   </div>
                   <div class="poi-sub">\${esc(f.sub)}</div>
                   <div class="poi-meta">
+                    <span class="rank-chip">熱度 #\${f.buzzRank || (i + 1)} · \${f.buzzScore || 80}分</span>
                     <span class="area-chip">\${esc(f.area)}</span>
                     <span class="tag-chip">\${esc(f.dish)}</span>
                     <span class="park-chip">🅿 \${esc(f.park)}</span>
@@ -2125,7 +2253,8 @@ const html = `<!DOCTYPE html>
           \`;
         }).join('');
       } else if (sub === 'shop') {
-        el.innerHTML = SHOP_SPOTS.map((s, i) => {
+        const rankNote = \`<div class="customs-note"><strong>聲量自動排序：</strong>依最新 YT 購物／伴手禮影片與網頁情報熱度自動排序。</div>\`;
+        el.innerHTML = rankNote + SHOP_SPOTS.map((s, i) => {
           const isDone = checkedSet.has(s.id);
           return \`
             <div class="poi-card \${isDone ? 'checked' : ''}" id="card-\${s.id}" onclick="ensureLayerAndFocus('shop', '\${s.id}', \${s.lat}, \${s.lng}, 15)">
@@ -2138,6 +2267,7 @@ const html = `<!DOCTYPE html>
                   </div>
                   <div class="poi-sub">\${esc(s.sub)}</div>
                   <div class="poi-meta">
+                    <span class="rank-chip">熱度 #\${s.buzzRank || (i + 1)} · \${s.buzzScore || 80}分</span>
                     <span class="area-chip">\${esc(s.area)}</span>
                     <span class="tag-chip">\${esc(s.hours)}</span>
                     <span class="park-chip">🅿 \${esc(s.park)}</span>
@@ -2164,6 +2294,7 @@ const html = `<!DOCTYPE html>
                     <button class="chk-btn \${isDone ? 'done' : ''}" id="chk-\${sp.id}" onclick="toggleCheck(event,'\${sp.id}')" title="標記已採買">✓</button>
                   </div>
                   <div class="poi-meta">
+                    <span class="rank-chip">熱度 #\${sp.buzzRank || (i + 1)} · \${sp.buzzScore || 75}分</span>
                     <span class="area-chip">\${esc(sp.area)}</span>
                     <span class="\${isWarn ? 'warn-chip' : 'ok-chip'}">\${esc(sp.carry)}</span>
                   </div>
@@ -2192,6 +2323,7 @@ const html = `<!DOCTYPE html>
                     <button class="chk-btn \${isDone ? 'done' : ''}" id="chk-\${sv.id}" onclick="toggleCheck(event,'\${sv.id}')" title="標記已收藏">✓</button>
                   </div>
                   <div class="poi-meta">
+                    <span class="rank-chip">熱度 #\${sv.buzzRank || (i + 1)} · \${sv.buzzScore || 75}分</span>
                     <span class="area-chip">\${esc(sv.area)}</span>
                     <span class="tag-chip">\${esc(sv.cat)}</span>
                     <span class="tag-chip">\${esc(sv.price)}</span>
@@ -2705,7 +2837,8 @@ const html = `<!DOCTYPE html>
         if (!checkedSet.has(p.id) || p.id === 'd1-1' || p.id === 'd4-5') return;
         upsert(p.id, {
           srcId: p.id, name: p.name, jp: p.jp, area: p.area, elev: p.elev, cat: p.cat,
-          kindLabel: '景點', lat: p.lat, lng: p.lng, stayMin: parseStayMinutes(p.stay, 65), stay: p.stay,
+          kindLabel: '景點', lat: p.lat, lng: p.lng, stayMin: p.stayMin || parseStayMinutes(p.stay, 65), stay: p.stay,
+          buzzScore: p.buzzScore, weight: p.weight, stayDeltaMin: p.stayDeltaMin,
           mapcode: p.mapcode, parkBadge: p.parkBadge, parkDetail: p.parkDetail,
           summary: p.summary, tips: p.tips, tag: p.tag
         });
@@ -3352,6 +3485,7 @@ const html = `<!DOCTYPE html>
 
     renderItinerary('all');
     renderGourmet('parking');
+    renderWeightBreakdown();
     renderStatsBars();
     renderVideoList(true);
     renderWebGuides(true);

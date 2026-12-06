@@ -11,7 +11,7 @@
 - **自動流程**：
   1. `scripts/fetch_yt.js` — 每日輪播抓取宮崎旅遊、購物、伴手禮、美食 YouTube 新影片並自動去重分類。
   2. `scripts/fetch_web_guides.js` — 每日自動彙整宮崎最新旅遊、購物與伴手禮網頁情報。
-  3. `scripts/build_webgis.js` ＋ `scripts/validate_webgis.js` — 自動重建並驗證 `index.html`。
+  3. `scripts/compute_weights.js` ＋ `scripts/build_webgis.js` ＋ `scripts/validate_webgis.js` — 依最新 YT 影片與網頁攻略聲量自動微調預設 4 天 3 夜停留權重與推薦排行（寫入 `data/itinerary_weights.json`），並重建驗證 `index.html`。
   4. 自動提交推送回 `main` 分支，觸發 GitHub Pages 即時發佈最新網頁。
 - **手動立即執行**：隨時可在 GitHub 儲存庫的 **Actions ➔ Daily Miyazaki WebGIS Auto-Iteration ➔ Run workflow** 一鍵觸發。
 
@@ -26,8 +26,10 @@ miyazaki-webgis/
 ├── data/
 │   ├── osrm_routes.json        # OSRM 實際道路路網軌跡（2,158 節點・總長 686 km）
 │   ├── yt_videos_clean.json    # 實測宮崎旅遊・購物・伴手禮 YouTube 影片資料集（每日增量更新）
-│   └── web_guides.json         # 宮崎旅遊・購物商圈・必買伴手禮網頁攻略情報（每日增量更新）
+│   ├── web_guides.json         # 宮崎旅遊・購物商圈・必買伴手禮網頁攻略情報（每日增量更新）
+│   └── itinerary_weights.json  # 每日最新聲量計算之預設行程權重與推薦排行快照
 └── scripts/
+    ├── compute_weights.js      # 依最新 YT 觀看數、新鮮度與網頁聲量微調預設行程權重
     ├── build_webgis.js         # 讀取 data/ 並建置 index.html
     ├── validate_webgis.js      # 驗證 index.html 語法、坐標範圍與資料完整性
     ├── fetch_osrm_routes.js    # 向 OSRM 重新抓取 4 日實際道路軌跡
