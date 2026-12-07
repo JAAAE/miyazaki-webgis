@@ -254,7 +254,8 @@
       "宮崎 自由行 攻略",
       "青島神社 日南海岸 旅遊",
       "宮崎 購物 逛街",
-      "宮崎 4天3夜 行程"
+      "宮崎 4天3夜 行程",
+      "宮崎 旅遊 2026"
     ],
     "tags": [
       "aoshima",
@@ -323,7 +324,8 @@
       "宮崎 自由行 攻略",
       "宮崎 美食 推薦",
       "宮崎 自駕 旅遊",
-      "宮崎車站 AMU PLAZA 逛街"
+      "宮崎車站 AMU PLAZA 逛街",
+      "宮崎 旅遊 2026"
     ],
     "tags": [
       "karamen",
@@ -614,7 +616,8 @@
     "published": "1 年前",
     "queries": [
       "宮崎 4天3夜",
-      "青島神社 鬼之洗衣板"
+      "青島神社 鬼之洗衣板",
+      "宮崎 4天3夜 行程"
     ],
     "tags": [
       "aoshima",
@@ -917,7 +920,8 @@
     "queries": [
       "宮崎 自駕",
       "宮崎縣 環島 全區 自駕",
-      "宮崎 自駕 旅遊"
+      "宮崎 自駕 旅遊",
+      "宮崎 自由行 攻略"
     ],
     "tags": [
       "west_kirishima",
@@ -7229,10 +7233,12 @@
     "published": "3 年前",
     "queries": [
       "宮崎 お土産 おすすめ",
-      "宮崎 お土産 ランキング"
+      "宮崎 お土産 ランキング",
+      "宮崎空港 お土産 グルメ"
     ],
     "tags": [
-      "shopping"
+      "shopping",
+      "karamen"
     ]
   },
   {
@@ -13283,6 +13289,37 @@
       "Miyazaki Japan travel vlog"
     ],
     "tags": [
+      "drive"
+    ]
+  },
+  {
+    "id": "vspYtgmOMYY",
+    "title": "飫肥城下町「食べあるき・町あるき」",
+    "channel": "日南テレビ!",
+    "views": "觀看次數：1,722次",
+    "length": "3:56",
+    "published": "17 年前",
+    "queries": [
+      "日南 飫肥 食べ歩き お土産"
+    ],
+    "tags": [
+      "shopping",
+      "nichinan",
+      "obi"
+    ]
+  },
+  {
+    "id": "XMLg30zK4JA",
+    "title": "3小時輕音樂 - 日本 - 宮崎青島海邊的寧靜黃昏 #study #cat #work",
+    "channel": "MUAJ Lofi Cat",
+    "views": "觀看次數：336次",
+    "length": "3:00:01",
+    "published": "4 天前",
+    "queries": [
+      "宮崎 4天3夜 行程"
+    ],
+    "tags": [
+      "aoshima",
       "drive"
     ]
   }

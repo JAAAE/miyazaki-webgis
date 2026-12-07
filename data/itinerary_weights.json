@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-06",
-  "ytCount": 843,
+  "updatedAt": "2026-12-07",
+  "ytCount": 845,
   "webCount": 120,
   "topBoosted": [
     {
@@ -9,7 +9,7 @@
       "name": "高千穗峽・真名井瀑布（峽谷划船）",
       "area": "高千穗町",
       "buzzScore": 98,
-      "weight": 1.27,
+      "weight": 1.28,
       "stayMin": 170,
       "stayDeltaMin": 20,
       "lat": 32.7022,
@@ -21,7 +21,7 @@
       "name": "青島神社・鬼之洗衣板",
       "area": "宮崎市青島",
       "buzzScore": 97,
-      "weight": 1.27,
+      "weight": 1.26,
       "stayMin": 105,
       "stayDeltaMin": 15,
       "lat": 31.8045,
@@ -81,7 +81,7 @@
       "area": "宮崎市",
       "ytHits": 81,
       "recentYtHits": 21,
-      "webHits": 9,
+      "webHits": 8,
       "buzzScore": 70,
       "scoreDelta": 0,
       "weight": 1,
@@ -225,10 +225,10 @@
       "area": "高千穗町",
       "ytHits": 89,
       "recentYtHits": 33,
-      "webHits": 5,
+      "webHits": 6,
       "buzzScore": 98,
       "scoreDelta": 0,
-      "weight": 1.27,
+      "weight": 1.28,
       "tier": "S 核心必訪",
       "baseStayMin": 150,
       "stayMin": 170,
@@ -249,9 +249,9 @@
       "weight": 1.07,
       "tier": "A 熱門主力",
       "baseStayMin": 55,
-      "stayMin": 55,
-      "stayDeltaMin": 0,
-      "time": "11:26 - 12:21"
+      "stayMin": 50,
+      "stayDeltaMin": -5,
+      "time": "11:26 - 12:16"
     },
     {
       "id": "d2-3",
@@ -267,9 +267,9 @@
       "weight": 1.02,
       "tier": "A 熱門主力",
       "baseStayMin": 80,
-      "stayMin": 70,
-      "stayDeltaMin": -10,
-      "time": "12:28 - 13:38"
+      "stayMin": 75,
+      "stayDeltaMin": -5,
+      "time": "12:23 - 13:38"
     },
     {
       "id": "d2-4",
@@ -313,12 +313,12 @@
       "seq": 1,
       "name": "青島神社・鬼之洗衣板",
       "area": "宮崎市青島",
-      "ytHits": 105,
-      "recentYtHits": 33,
-      "webHits": 6,
+      "ytHits": 106,
+      "recentYtHits": 34,
+      "webHits": 4,
       "buzzScore": 97,
       "scoreDelta": 0,
-      "weight": 1.27,
+      "weight": 1.26,
       "tier": "S 核心必訪",
       "baseStayMin": 90,
       "stayMin": 105,
@@ -385,7 +385,7 @@
       "seq": 5,
       "name": "飫肥城下町（九州小京都・邊走邊吃）",
       "area": "日南市",
-      "ytHits": 55,
+      "ytHits": 56,
       "recentYtHits": 21,
       "webHits": 2,
       "buzzScore": 82,
@@ -533,19 +533,19 @@
     },
     {
       "rank": 4,
+      "id": "f-8",
+      "name": "釜揚げうどん 織田薪 本店",
+      "buzzScore": 84,
+      "ytHits": 8,
+      "webHits": 0
+    },
+    {
+      "rank": 5,
       "id": "f-10",
       "name": "フルーツ大野",
       "buzzScore": 84,
       "ytHits": 6,
       "webHits": 2
-    },
-    {
-      "rank": 5,
-      "id": "f-8",
-      "name": "釜揚げうどん 織田薪 本店",
-      "buzzScore": 83,
-      "ytHits": 8,
-      "webHits": 0
     },
     {
       "rank": 6,
@@ -567,9 +567,9 @@
       "rank": 8,
       "id": "f-4",
       "name": "千穂の家 元祖流しそうめん",
-      "buzzScore": 73,
+      "buzzScore": 72,
       "ytHits": 8,
-      "webHits": 1
+      "webHits": 0
     },
     {
       "rank": 9,
@@ -643,13 +643,13 @@
       "name": "宮崎山形屋（百貨地下銘菓街）",
       "buzzScore": 77,
       "ytHits": 5,
-      "webHits": 3
+      "webHits": 2
     },
     {
       "rank": 6,
       "id": "s-7",
       "name": "道の駅 なんごう（南鄉）",
-      "buzzScore": 67,
+      "buzzScore": 68,
       "ytHits": 7,
       "webHits": 2
     },
@@ -783,7 +783,7 @@
       "name": "青島神社「產靈紙縒」・貝殼繪馬＆限定御朱印帳",
       "buzzScore": 98,
       "ytHits": 65,
-      "webHits": 3
+      "webHits": 2
     },
     {
       "rank": 3,
