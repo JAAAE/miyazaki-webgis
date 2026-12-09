@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08",
-  "ytCount": 862,
+  "updatedAt": "2026-12-09",
+  "ytCount": 869,
   "webCount": 120,
   "topBoosted": [
     {
@@ -81,7 +81,7 @@
       "area": "宮崎市",
       "ytHits": 82,
       "recentYtHits": 21,
-      "webHits": 8,
+      "webHits": 7,
       "buzzScore": 70,
       "scoreDelta": 0,
       "weight": 1,
@@ -155,7 +155,7 @@
       "recentYtHits": 7,
       "webHits": 0,
       "buzzScore": 70,
-      "scoreDelta": 1,
+      "scoreDelta": 0,
       "weight": 1.02,
       "tier": "A 熱門主力",
       "baseStayMin": 45,
@@ -191,7 +191,7 @@
       "recentYtHits": 9,
       "webHits": 0,
       "buzzScore": 79,
-      "scoreDelta": 1,
+      "scoreDelta": 0,
       "weight": 1.1,
       "tier": "A 熱門主力",
       "baseStayMin": 45,
@@ -263,7 +263,7 @@
       "recentYtHits": 13,
       "webHits": 0,
       "buzzScore": 69,
-      "scoreDelta": -1,
+      "scoreDelta": 0,
       "weight": 1.02,
       "tier": "A 熱門主力",
       "baseStayMin": 80,
@@ -281,7 +281,7 @@
       "recentYtHits": 3,
       "webHits": 0,
       "buzzScore": 54,
-      "scoreDelta": 2,
+      "scoreDelta": 0,
       "weight": 0.88,
       "tier": "B 深度精選",
       "baseStayMin": 50,
@@ -315,9 +315,9 @@
       "area": "宮崎市青島",
       "ytHits": 111,
       "recentYtHits": 38,
-      "webHits": 6,
+      "webHits": 7,
       "buzzScore": 99,
-      "scoreDelta": 2,
+      "scoreDelta": 0,
       "weight": 1.28,
       "tier": "S 核心必訪",
       "baseStayMin": 90,
@@ -335,7 +335,7 @@
       "recentYtHits": 2,
       "webHits": 2,
       "buzzScore": 69,
-      "scoreDelta": 1,
+      "scoreDelta": 0,
       "weight": 1.02,
       "tier": "A 熱門主力",
       "baseStayMin": 40,
@@ -461,7 +461,7 @@
       "recentYtHits": 19,
       "webHits": 2,
       "buzzScore": 96,
-      "scoreDelta": 1,
+      "scoreDelta": 0,
       "weight": 1.25,
       "tier": "S 核心必訪",
       "baseStayMin": 80,
@@ -475,9 +475,9 @@
       "seq": 4,
       "name": "宮崎市區最終美食與伴手禮採買",
       "area": "宮崎市",
-      "ytHits": 63,
+      "ytHits": 64,
       "recentYtHits": 11,
-      "webHits": 44,
+      "webHits": 43,
       "buzzScore": 99,
       "scoreDelta": 0,
       "weight": 1.28,
@@ -495,7 +495,7 @@
       "area": "宮崎市",
       "ytHits": 46,
       "recentYtHits": 9,
-      "webHits": 33,
+      "webHits": 32,
       "buzzScore": 70,
       "scoreDelta": 0,
       "weight": 1,
@@ -535,7 +535,7 @@
       "rank": 4,
       "id": "f-10",
       "name": "フルーツ大野",
-      "buzzScore": 85,
+      "buzzScore": 86,
       "ytHits": 7,
       "webHits": 2
     },
@@ -543,7 +543,7 @@
       "rank": 5,
       "id": "f-8",
       "name": "釜揚げうどん 織田薪 本店",
-      "buzzScore": 84,
+      "buzzScore": 85,
       "ytHits": 8,
       "webHits": 0
     },
@@ -551,7 +551,7 @@
       "rank": 6,
       "id": "f-2",
       "name": "辛麺屋 桝元 本店",
-      "buzzScore": 83,
+      "buzzScore": 84,
       "ytHits": 8,
       "webHits": 0
     },
@@ -559,7 +559,7 @@
       "rank": 7,
       "id": "f-9",
       "name": "一平寿し（元祖レタス巻）",
-      "buzzScore": 76,
+      "buzzScore": 77,
       "ytHits": 0,
       "webHits": 0
     },
@@ -583,9 +583,9 @@
       "rank": 10,
       "id": "f-7",
       "name": "丸万焼鳥 本店",
-      "buzzScore": 62,
+      "buzzScore": 64,
       "ytHits": 17,
-      "webHits": 1
+      "webHits": 2
     },
     {
       "rank": 11,
@@ -611,30 +611,30 @@
       "name": "みやざき物産館 KONNE",
       "buzzScore": 99,
       "ytHits": 42,
-      "webHits": 30
+      "webHits": 31
     },
     {
       "rank": 2,
       "id": "s-2",
       "name": "AMU PLAZA 宮崎・ひむかきらめき市場",
       "buzzScore": 95,
-      "ytHits": 28,
+      "ytHits": 29,
       "webHits": 3
     },
     {
       "rank": 3,
       "id": "s-5",
       "name": "宮崎九重葛機場 2F 伴手禮大街",
-      "buzzScore": 95,
+      "buzzScore": 94,
       "ytHits": 22,
-      "webHits": 7
+      "webHits": 6
     },
     {
       "rank": 4,
       "id": "s-4",
       "name": "AEON MALL 宮崎",
       "buzzScore": 88,
-      "ytHits": 30,
+      "ytHits": 31,
       "webHits": 3
     },
     {
@@ -642,7 +642,7 @@
       "id": "s-3",
       "name": "宮崎山形屋（百貨地下銘菓街）",
       "buzzScore": 77,
-      "ytHits": 5,
+      "ytHits": 6,
       "webHits": 2
     },
     {
@@ -699,12 +699,20 @@
       "rank": 2,
       "id": "sp-9",
       "name": "宮崎地頭雞炭火燒（真空常溫包）",
-      "buzzScore": 89,
+      "buzzScore": 90,
       "ytHits": 14,
-      "webHits": 1
+      "webHits": 2
     },
     {
       "rank": 3,
+      "id": "sp-1",
+      "name": "起司饅頭（チーズ饅頭）",
+      "buzzScore": 90,
+      "ytHits": 13,
+      "webHits": 4
+    },
+    {
+      "rank": 4,
       "id": "sp-6",
       "name": "完熟芒果「太陽之子」甜點・南國布丁",
       "buzzScore": 87,
@@ -712,28 +720,20 @@
       "webHits": 2
     },
     {
-      "rank": 4,
-      "id": "sp-1",
-      "name": "起司饅頭（チーズ饅頭）",
-      "buzzScore": 86,
-      "ytHits": 9,
+      "rank": 5,
+      "id": "sp-3",
+      "name": "日向夏（ひゅうがなつ）點心＆沙拉醬",
+      "buzzScore": 80,
+      "ytHits": 5,
       "webHits": 4
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "sp-8",
       "name": "宮崎辛麵 桝元即食包（無肉純湯款）",
       "buzzScore": 78,
       "ytHits": 8,
       "webHits": 0
-    },
-    {
-      "rank": 6,
-      "id": "sp-3",
-      "name": "日向夏（ひゅうがなつ）點心＆沙拉醬",
-      "buzzScore": 78,
-      "ytHits": 4,
-      "webHits": 4
     },
     {
       "rank": 7,
@@ -783,7 +783,7 @@
       "name": "青島神社「產靈紙縒」・貝殼繪馬＆限定御朱印帳",
       "buzzScore": 98,
       "ytHits": 66,
-      "webHits": 2
+      "webHits": 3
     },
     {
       "rank": 3,
