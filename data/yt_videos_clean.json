@@ -279,7 +279,8 @@
     "queries": [
       "宮崎 旅遊",
       "宮崎 旅遊 2026",
-      "宮崎 自由行 攻略"
+      "宮崎 自由行 攻略",
+      "宮崎 旅遊 2025"
     ],
     "tags": [
       "takachiho",
@@ -2947,7 +2948,8 @@
     "published": "1 年前",
     "queries": [
       "宮崎 旅行 vlog",
-      "高千穂 お土産 グルメ"
+      "高千穂 お土産 グルメ",
+      "宮崎 旅遊 2025"
     ],
     "tags": [
       "takachiho",
@@ -3073,7 +3075,8 @@
     "queries": [
       "宮崎 観光 おすすめ",
       "高千穂峡 観光",
-      "宮崎 観光 2025 おすすめ"
+      "宮崎 観光 2025 おすすめ",
+      "高千穂 お土産 グルメ"
     ],
     "tags": [
       "takachiho",
@@ -3082,7 +3085,8 @@
       "udo",
       "moai",
       "karamen",
-      "drive"
+      "drive",
+      "shopping"
     ]
   },
   {
@@ -3688,12 +3692,15 @@
     "published": "1 年前",
     "queries": [
       "高千穂峡 観光",
-      "宮崎 観光 2025 おすすめ"
+      "宮崎 観光 2025 おすすめ",
+      "高千穂 お土産 グルメ"
     ],
     "tags": [
       "takachiho",
       "amanoiwato",
-      "drive"
+      "drive",
+      "shopping",
+      "karamen"
     ]
   },
   {
@@ -6718,12 +6725,15 @@
       "宮崎 お土産 おすすめ",
       "宮崎 お土産 ランキング",
       "宮崎空港 お土産 グルメ",
-      "高千穂 お土産 グルメ"
+      "高千穂 お土産 グルメ",
+      "日南 飫肥 食べ歩き お土産"
     ],
     "tags": [
       "shopping",
       "karamen",
-      "takachiho"
+      "takachiho",
+      "nichinan",
+      "obi"
     ]
   },
   {
@@ -9153,7 +9163,8 @@
     "published": "1 天前",
     "queries": [
       "宮崎 4天3夜 行程",
-      "宮崎 旅遊 2026"
+      "宮崎 旅遊 2026",
+      "宮崎 旅遊 2025"
     ],
     "tags": [
       "drive"
@@ -13685,6 +13696,72 @@
     ],
     "tags": [
       "shopping"
+    ]
+  },
+  {
+    "id": "RgyA6bYiEWg",
+    "title": "【特産品】飫肥せんべい（宮崎県日南市）",
+    "channel": "日南テレビ!",
+    "views": "觀看次數：6,299次",
+    "length": "2:56",
+    "published": "16 年前",
+    "queries": [
+      "日南 飫肥 食べ歩き お土産"
+    ],
+    "tags": [
+      "shopping",
+      "nichinan",
+      "obi"
+    ]
+  },
+  {
+    "id": "N6H3xZGi86w",
+    "title": "宮崎ゆる旅　日南市で５軒ハシゴして食い歩き満喫",
+    "channel": "やっさんゆる旅",
+    "views": "觀看次數：3,841次",
+    "length": "22:45",
+    "published": "7 個月前",
+    "queries": [
+      "日南 飫肥 食べ歩き お土産"
+    ],
+    "tags": [
+      "shopping",
+      "nichinan",
+      "obi"
+    ]
+  },
+  {
+    "id": "gN4XM6WE8yE",
+    "title": "【日本】自駕遊九州宮崎景點美食全攻略｜霧島神秘溫泉旅館開箱，豪華住宿坐纜車浸溫泉♨️？絕世景點高千穗峽，宮崎必去景點，鬼之洗衫板，復活島像，全日本唯一懸崖神社⛩️，宮崎美食推介",
+    "channel": "Chris To Japan",
+    "views": "觀看次數：13,441次",
+    "length": "34:11",
+    "published": "1 天前",
+    "queries": [
+      "宮崎 旅遊 2025",
+      "宮崎 自由行 攻略",
+      "宮崎 4天3夜 行程"
+    ],
+    "tags": [
+      "takachiho",
+      "west_kirishima",
+      "karamen",
+      "hotel",
+      "drive"
+    ]
+  },
+  {
+    "id": "Hz0oSesP21c",
+    "title": "261127 日本宮崎阿蘇 11天10夜全記錄",
+    "channel": "黃孝皮紀錄片",
+    "views": "觀看次數：97次",
+    "length": "22:51",
+    "published": "1 天前",
+    "queries": [
+      "宮崎 4天3夜 行程"
+    ],
+    "tags": [
+      "drive"
     ]
   }
 ]
