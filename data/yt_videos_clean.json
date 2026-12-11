@@ -233,11 +233,13 @@
       "宮崎 自駕",
       "宮崎 旅遊 2025",
       "宮崎 自由行 攻略",
-      "宮崎 自駕 旅遊"
+      "宮崎 自駕 旅遊",
+      "青島神社 日南海岸 旅遊"
     ],
     "tags": [
       "nichinan",
-      "drive"
+      "drive",
+      "aoshima"
     ]
   },
   {
@@ -2768,7 +2770,8 @@
     "length": "19:30",
     "published": "1 年前",
     "queries": [
-      "宮崎 旅行 vlog"
+      "宮崎 旅行 vlog",
+      "宮崎 旅行 3泊4日 vlog"
     ],
     "tags": [
       "takachiho",
@@ -13372,12 +13375,14 @@
     "length": "22:44",
     "published": "1 年前",
     "queries": [
-      "青島神社 日南海岸 旅遊"
+      "青島神社 日南海岸 旅遊",
+      "宮崎 旅行 3泊4日 vlog"
     ],
     "tags": [
       "aoshima",
       "nichinan",
-      "karamen"
+      "karamen",
+      "drive"
     ]
   },
   {
@@ -13740,14 +13745,19 @@
     "queries": [
       "宮崎 旅遊 2025",
       "宮崎 自由行 攻略",
-      "宮崎 4天3夜 行程"
+      "宮崎 4天3夜 行程",
+      "宮崎 自駕 旅遊",
+      "宮崎 美食 推薦",
+      "延岡 辛麵 南蠻雞 旅遊"
     ],
     "tags": [
       "takachiho",
       "west_kirishima",
       "karamen",
       "hotel",
-      "drive"
+      "drive",
+      "hyuga",
+      "nanban"
     ]
   },
   {
@@ -13759,6 +13769,134 @@
     "published": "1 天前",
     "queries": [
       "宮崎 4天3夜 行程"
+    ],
+    "tags": [
+      "drive"
+    ]
+  },
+  {
+    "id": "AeQzji9wK7Y",
+    "title": "【2026 九州自駕】絕美高千穗划船 🚣 深入阿蘇押戶石群秘境 ⛰️ 汽車直接開上渡輪！跨海溫泉之旅 ⛴️ 佐賀/福岡/熊本全紀錄",
+    "channel": "好星期 • 真黑皮 | GoodWeekHappy",
+    "views": "觀看次數：5,597次",
+    "length": "31:28",
+    "published": "8 個月前",
+    "queries": [
+      "高千穗峽 划船 攻略"
+    ],
+    "tags": [
+      "takachiho",
+      "hotel",
+      "drive"
+    ]
+  },
+  {
+    "id": "81q1JPav57s",
+    "title": "🇯🇵九州自由行Episode 3.|秘境高千穗峽划船✨、搭直升機看阿蘇火山口🌋、不踩雷必吃美食💕 | Yoyo Huang",
+    "channel": "Yoyo",
+    "views": "觀看次數：6,321次",
+    "length": "19:43",
+    "published": "1 年前",
+    "queries": [
+      "高千穗峽 划船 攻略"
+    ],
+    "tags": [
+      "takachiho",
+      "karamen",
+      "drive"
+    ]
+  },
+  {
+    "id": "Xzn6DAlB_7g",
+    "title": "九州自由行 EP.5｜海神的神社｜鬼的洗衣板｜超新鮮龍蝦刺身｜走一趟日南最神秘的海岸線！",
+    "channel": "遛貓日記Meow Travel",
+    "views": "觀看次數：145次",
+    "length": "16:05",
+    "published": "1 年前",
+    "queries": [
+      "青島神社 日南海岸 旅遊"
+    ],
+    "tags": [
+      "aoshima",
+      "nichinan",
+      "drive"
+    ]
+  },
+  {
+    "id": "n4mOAdsQZB4",
+    "title": "［九州］九州溫泉旅～日南～宮崎~摘士多啤梨 ～鵜戶神宮 ～Sunmesse ～青島神社 ～鬼之洗衫板",
+    "channel": "慢活.力高",
+    "views": "觀看次數：228次",
+    "length": "10:39",
+    "published": "7 年前",
+    "queries": [
+      "青島神社 日南海岸 旅遊"
+    ],
+    "tags": [
+      "aoshima",
+      "nichinan",
+      "udo",
+      "moai",
+      "hotel"
+    ]
+  },
+  {
+    "id": "Q8yoQiH8WI0",
+    "title": "【延岡ランチ】大人気店が移転！「わが家」のカレー＆チキン南蛮・唐揚げ定食",
+    "channel": "のべしる",
+    "views": "觀看次數：1,356次",
+    "length": "13:52",
+    "published": "5 小時前",
+    "queries": [
+      "延岡 辛麵 南蠻雞 旅遊"
+    ],
+    "tags": [
+      "hyuga",
+      "nanban",
+      "karamen"
+    ]
+  },
+  {
+    "id": "G1twwrC_QAk",
+    "title": "チキン南蛮の本場は宮崎県延岡市です。日本中で有名です❤️🇯🇵🇵🇭 #couplevlog #foodblogger #japanvlog #ldrcouple #ldrrelationship ",
+    "channel": "JomarZapTV",
+    "views": "觀看次數：23次",
+    "length": "5:20",
+    "published": "8 天前",
+    "queries": [
+      "延岡 辛麵 南蠻雞 旅遊"
+    ],
+    "tags": [
+      "hyuga",
+      "nanban",
+      "karamen"
+    ]
+  },
+  {
+    "id": "_0RmrGlH584",
+    "title": "#MM｜炮台山拉麵店靠唐揚雞吸客 重100g拳頭咁大 $188正宗日本南蠻雞冇醬成塊食？靈感源自葡萄牙醋醃炸魚 太古天后兩間日本金賞炸雞點解結業？｜#美味道來 #4K",
+    "channel": "Mill MILK",
+    "views": "觀看次數：175,913次",
+    "length": "12:41",
+    "published": "3 年前",
+    "queries": [
+      "延岡 辛麵 南蠻雞 旅遊"
+    ],
+    "tags": [
+      "hyuga",
+      "nanban",
+      "karamen"
+    ]
+  },
+  {
+    "id": "V3OHwCzGAU8",
+    "title": "念願の宮崎旅行した動画",
+    "channel": "やまちゃんねる",
+    "views": "觀看次數：2,182次",
+    "length": "14:32",
+    "published": "10 個月前",
+    "queries": [
+      "宮崎 旅行 3泊4日 vlog"
     ],
     "tags": [
       "drive"
