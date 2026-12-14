@@ -896,7 +896,8 @@
     "length": "3:01",
     "published": "10 年前",
     "queries": [
-      "宮崎 美食"
+      "宮崎 美食",
+      "宮崎 美食 推薦"
     ],
     "tags": [
       "karamen",
@@ -1832,12 +1833,15 @@
     "length": "10:29",
     "published": "5 個月前",
     "queries": [
-      "宮崎牛 南蠻雞 地雞"
+      "宮崎牛 南蠻雞 地雞",
+      "延岡 辛麵 南蠻雞 旅遊"
     ],
     "tags": [
       "beef",
       "nanban",
-      "jidori"
+      "jidori",
+      "hyuga",
+      "karamen"
     ]
   },
   {
@@ -1865,14 +1869,16 @@
     "length": "47:01",
     "published": "3 年前",
     "queries": [
-      "宮崎牛 南蠻雞 地雞"
+      "宮崎牛 南蠻雞 地雞",
+      "延岡 辛麵 南蠻雞 旅遊"
     ],
     "tags": [
       "beef",
       "nanban",
       "jidori",
       "karamen",
-      "drive"
+      "drive",
+      "hyuga"
     ]
   },
   {
@@ -2956,7 +2962,8 @@
     "queries": [
       "宮崎 旅行 vlog",
       "高千穂 お土産 グルメ",
-      "宮崎 旅遊 2025"
+      "宮崎 旅遊 2025",
+      "延岡 辛麵 南蠻雞 旅遊"
     ],
     "tags": [
       "takachiho",
@@ -2964,7 +2971,8 @@
       "nanban",
       "karamen",
       "drive",
-      "shopping"
+      "shopping",
+      "hyuga"
     ]
   },
   {
@@ -3521,7 +3529,8 @@
     "length": "6:36",
     "published": "6 年前",
     "queries": [
-      "宮崎 グルメ ランチ"
+      "宮崎 グルメ ランチ",
+      "宮崎 観光 2025 おすすめ"
     ],
     "tags": [
       "karamen",
@@ -6416,7 +6425,8 @@
     "length": "3:54",
     "published": "4 年前",
     "queries": [
-      "宮崎 日向市 旅遊 馬背"
+      "宮崎 日向市 旅遊 馬背",
+      "日向市 馬背 祈願之海 旅遊"
     ],
     "tags": [
       "hyuga",
@@ -13966,5 +13976,100 @@
       "宮崎 旅遊 2026"
     ],
     "tags": []
+  },
+  {
+    "id": "flhBy7hFwoU",
+    "title": "【直ちゃん】これが元祖チキン南蛮！延岡の行列店を東国原英夫が実食！",
+    "channel": "そのまんま宮崎",
+    "views": "觀看次數：14,725次",
+    "length": "9:12",
+    "published": "2 年前",
+    "queries": [
+      "延岡 辛麵 南蠻雞 旅遊"
+    ],
+    "tags": [
+      "hyuga",
+      "nanban",
+      "karamen"
+    ]
+  },
+  {
+    "id": "A4dOpmUwyeI",
+    "title": "【宮崎グルメ2024｜ひとり旅】チキン南蛮・宮崎うどん・炭火もも焼き・宮崎餃子・宮崎の名物グルメを食す動画【宮崎・宮崎グルメ・ひとり旅・Miyazaki・Trip】",
+    "channel": "タケオジチャンネル",
+    "views": "觀看次數：51,002次",
+    "length": "23:57",
+    "published": "2 年前",
+    "queries": [
+      "延岡 辛麵 南蠻雞 旅遊"
+    ],
+    "tags": [
+      "hyuga",
+      "nanban",
+      "karamen"
+    ]
+  },
+  {
+    "id": "w9f4UqSxPo0",
+    "title": "【地元民が案内】元祖チキン南蛮「直ちゃん」への行き方→延岡の本当に旨い裏名店も紹介",
+    "channel": "やっぱリリリー【九州ライダー】",
+    "views": "觀看次數：1,143次",
+    "length": "13:24",
+    "published": "10 個月前",
+    "queries": [
+      "延岡 辛麵 南蠻雞 旅遊"
+    ],
+    "tags": [
+      "hyuga",
+      "nanban",
+      "karamen"
+    ]
+  },
+  {
+    "id": "xYk3PXE2NqI",
+    "title": "【宮崎】超好みのパンに穴場の絶品チキン南蛮、ひたすら食べ続ける爆食ひとり旅",
+    "channel": "うさもぐるめ",
+    "views": "觀看次數：81,253次",
+    "length": "23:26",
+    "published": "1 年前",
+    "queries": [
+      "延岡 辛麵 南蠻雞 旅遊"
+    ],
+    "tags": [
+      "hyuga",
+      "nanban",
+      "karamen"
+    ]
+  },
+  {
+    "id": "rZ8a2g444gM",
+    "title": "【宮崎観光/グルメ】延岡市の定番観光スポットと美味しいグルメ７選",
+    "channel": "旅行の達人",
+    "views": "觀看次數：17,423次",
+    "length": "11:03",
+    "published": "2 年前",
+    "queries": [
+      "延岡 辛麵 南蠻雞 旅遊"
+    ],
+    "tags": [
+      "hyuga",
+      "nanban",
+      "karamen"
+    ]
+  },
+  {
+    "id": "oEMyyeFXbMU",
+    "title": "【vlog】2026プロ野球 春季キャンプin宮崎🌺✨|オリックスバファローズ⚾️|迫力満点の練習見学💮|宮崎グルメを堪能🏝️|3泊4日の宮崎旅✈️",
+    "channel": "Rii",
+    "views": "觀看次數：6,455次",
+    "length": "18:03",
+    "published": "10 個月前",
+    "queries": [
+      "宮崎 旅行 3泊4日 vlog"
+    ],
+    "tags": [
+      "karamen",
+      "drive"
+    ]
   }
 ]
