@@ -181,7 +181,8 @@
       "宮崎 旅遊",
       "宮崎 景點",
       "宮崎 旅遊 2025",
-      "宮崎 旅遊 2026"
+      "宮崎 旅遊 2026",
+      "宮崎 自由行 攻略"
     ],
     "tags": [
       "takachiho",
@@ -333,7 +334,8 @@
       "宮崎 美食 推薦",
       "宮崎 自駕 旅遊",
       "宮崎車站 AMU PLAZA 逛街",
-      "宮崎 旅遊 2026"
+      "宮崎 旅遊 2026",
+      "宮崎 4天3夜 行程"
     ],
     "tags": [
       "karamen",
@@ -2315,10 +2317,13 @@
     "length": "5:35",
     "published": "6 年前",
     "queries": [
-      "飫肥城下町 宮崎"
+      "飫肥城下町 宮崎",
+      "日南 飫肥 食べ歩き お土産"
     ],
     "tags": [
-      "obi"
+      "obi",
+      "shopping",
+      "nichinan"
     ]
   },
   {
@@ -14162,5 +14167,69 @@
       "shopping",
       "karamen"
     ]
+  },
+  {
+    "id": "nDoyQ7ALLNg",
+    "title": "【宮崎グルメ】1000円で大満足！日南・飫肥城下町を食べ歩き＆鵜戸神宮へ",
+    "channel": "ムラタ拉麺ちゃんねる",
+    "views": "觀看次數：72次",
+    "length": "24:17",
+    "published": "1 小時前",
+    "queries": [
+      "日南 飫肥 食べ歩き お土産"
+    ],
+    "tags": [
+      "shopping",
+      "nichinan",
+      "udo",
+      "obi",
+      "karamen"
+    ]
+  },
+  {
+    "id": "01fmE7PX8oo",
+    "title": "飫肥城下町に「？」模様のニシキゴイ　小学生が発見！（宮崎県日南市）",
+    "channel": "第二日南テレビ!",
+    "views": "觀看次數：28次",
+    "length": "0:34",
+    "published": "3 小時前",
+    "queries": [
+      "日南 飫肥 食べ歩き お土産"
+    ],
+    "tags": [
+      "shopping",
+      "nichinan",
+      "obi"
+    ]
+  },
+  {
+    "id": "7nK8tvmzDBs",
+    "title": "秋遊都城市必訪神柱宮，宮崎縣南九州千年歷史能量聖地！仰望25公尺巨型大鳥居與秋楓參道，順遊宮崎牛與霧島燒酎美食聖地。從ＪＲ都城站步行15分即達，自由行新手必看攻略。如何前往？很簡單！",
+    "channel": "日本自助行超狂達人",
+    "views": "觀看次數：192次",
+    "length": "30:56",
+    "published": "11 個月前",
+    "queries": [
+      "宮崎 旅遊 2025"
+    ],
+    "tags": [
+      "shopping",
+      "west_kirishima",
+      "beef",
+      "karamen",
+      "drive"
+    ]
+  },
+  {
+    "id": "OX6Ra_LM2_Q",
+    "title": "Miyazaki 🇯🇵 6 Things to Do in Japan's Tropical South",
+    "channel": "YunoToTravel",
+    "views": "觀看次數：335次",
+    "length": "7:10",
+    "published": "10 天前",
+    "queries": [
+      "宮崎 旅遊 2026"
+    ],
+    "tags": []
   }
 ]
