@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17",
-  "ytCount": 904,
+  "updatedAt": "2026-12-18",
+  "ytCount": 906,
   "webCount": 120,
   "topBoosted": [
     {
@@ -191,7 +191,7 @@
       "recentYtHits": 9,
       "webHits": 0,
       "buzzScore": 79,
-      "scoreDelta": -1,
+      "scoreDelta": 0,
       "weight": 1.11,
       "tier": "A 熱門主力",
       "baseStayMin": 45,
@@ -209,7 +209,7 @@
       "recentYtHits": 11,
       "webHits": 1,
       "buzzScore": 75,
-      "scoreDelta": 1,
+      "scoreDelta": 0,
       "weight": 1.07,
       "tier": "A 熱門主力",
       "baseStayMin": 120,
@@ -297,7 +297,7 @@
       "area": "宮崎市",
       "ytHits": 31,
       "recentYtHits": 11,
-      "webHits": 24,
+      "webHits": 25,
       "buzzScore": 83,
       "scoreDelta": 0,
       "weight": 1.14,
@@ -335,7 +335,7 @@
       "recentYtHits": 2,
       "webHits": 4,
       "buzzScore": 71,
-      "scoreDelta": 1,
+      "scoreDelta": 0,
       "weight": 1.03,
       "tier": "A 熱門主力",
       "baseStayMin": 40,
@@ -475,9 +475,9 @@
       "seq": 4,
       "name": "宮崎市區最終美食與伴手禮採買",
       "area": "宮崎市",
-      "ytHits": 64,
+      "ytHits": 65,
       "recentYtHits": 11,
-      "webHits": 44,
+      "webHits": 43,
       "buzzScore": 99,
       "scoreDelta": 0,
       "weight": 1.28,
@@ -493,7 +493,7 @@
       "seq": 5,
       "name": "宮崎九重葛機場（還車＆最後掃貨）",
       "area": "宮崎市",
-      "ytHits": 47,
+      "ytHits": 48,
       "recentYtHits": 10,
       "webHits": 28,
       "buzzScore": 70,
@@ -519,9 +519,9 @@
       "rank": 2,
       "id": "f-5",
       "name": "橘通り ミヤチク APAS",
-      "buzzScore": 93,
+      "buzzScore": 94,
       "ytHits": 26,
-      "webHits": 25
+      "webHits": 26
     },
     {
       "rank": 3,
@@ -533,19 +533,19 @@
     },
     {
       "rank": 4,
+      "id": "f-10",
+      "name": "フルーツ大野",
+      "buzzScore": 84,
+      "ytHits": 7,
+      "webHits": 1
+    },
+    {
+      "rank": 5,
       "id": "f-12",
       "name": "霧島ファクトリーガーデン",
       "buzzScore": 83,
       "ytHits": 29,
       "webHits": 0
-    },
-    {
-      "rank": 5,
-      "id": "f-10",
-      "name": "フルーツ大野",
-      "buzzScore": 83,
-      "ytHits": 7,
-      "webHits": 1
     },
     {
       "rank": 6,
@@ -610,7 +610,7 @@
       "id": "s-1",
       "name": "みやざき物産館 KONNE",
       "buzzScore": 99,
-      "ytHits": 42,
+      "ytHits": 43,
       "webHits": 25
     },
     {
@@ -619,7 +619,7 @@
       "name": "AMU PLAZA 宮崎・ひむかきらめき市場",
       "buzzScore": 97,
       "ytHits": 34,
-      "webHits": 4
+      "webHits": 3
     },
     {
       "rank": 3,
@@ -699,8 +699,8 @@
       "rank": 2,
       "id": "sp-1",
       "name": "起司饅頭（チーズ饅頭）",
-      "buzzScore": 90,
-      "ytHits": 14,
+      "buzzScore": 91,
+      "ytHits": 15,
       "webHits": 4
     },
     {
