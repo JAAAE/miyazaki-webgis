@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18",
-  "ytCount": 906,
+  "updatedAt": "2026-12-19",
+  "ytCount": 910,
   "webCount": 120,
   "topBoosted": [
     {
@@ -20,8 +20,8 @@
       "day": 3,
       "name": "青島神社・鬼之洗衣板",
       "area": "宮崎市青島",
-      "buzzScore": 99,
-      "weight": 1.28,
+      "buzzScore": 98,
+      "weight": 1.27,
       "stayMin": 105,
       "stayDeltaMin": 15,
       "lat": 31.8045,
@@ -79,8 +79,8 @@
       "seq": 1,
       "name": "宮崎九重葛機場（KMI 取車）",
       "area": "宮崎市",
-      "ytHits": 85,
-      "recentYtHits": 24,
+      "ytHits": 86,
+      "recentYtHits": 25,
       "webHits": 8,
       "buzzScore": 70,
       "scoreDelta": 0,
@@ -223,8 +223,8 @@
       "seq": 1,
       "name": "高千穗峽・真名井瀑布（峽谷划船）",
       "area": "高千穗町",
-      "ytHits": 92,
-      "recentYtHits": 35,
+      "ytHits": 93,
+      "recentYtHits": 36,
       "webHits": 7,
       "buzzScore": 99,
       "scoreDelta": 0,
@@ -315,10 +315,10 @@
       "area": "宮崎市青島",
       "ytHits": 112,
       "recentYtHits": 38,
-      "webHits": 7,
-      "buzzScore": 99,
-      "scoreDelta": 0,
-      "weight": 1.28,
+      "webHits": 6,
+      "buzzScore": 98,
+      "scoreDelta": -1,
+      "weight": 1.27,
       "tier": "S 核心必訪",
       "baseStayMin": 90,
       "stayMin": 105,
@@ -495,7 +495,7 @@
       "area": "宮崎市",
       "ytHits": 48,
       "recentYtHits": 10,
-      "webHits": 28,
+      "webHits": 27,
       "buzzScore": 70,
       "scoreDelta": 0,
       "weight": 1,
@@ -513,7 +513,7 @@
       "name": "味のおぐら 本店",
       "buzzScore": 99,
       "ytHits": 59,
-      "webHits": 1
+      "webHits": 2
     },
     {
       "rank": 2,
@@ -535,7 +535,7 @@
       "rank": 4,
       "id": "f-10",
       "name": "フルーツ大野",
-      "buzzScore": 84,
+      "buzzScore": 83,
       "ytHits": 7,
       "webHits": 1
     },
@@ -543,7 +543,7 @@
       "rank": 5,
       "id": "f-12",
       "name": "霧島ファクトリーガーデン",
-      "buzzScore": 83,
+      "buzzScore": 82,
       "ytHits": 29,
       "webHits": 0
     },
@@ -575,7 +575,7 @@
       "rank": 9,
       "id": "f-3",
       "name": "海の駅 ほそしま（細島港）",
-      "buzzScore": 65,
+      "buzzScore": 64,
       "ytHits": 8,
       "webHits": 2
     },
@@ -611,7 +611,7 @@
       "name": "みやざき物産館 KONNE",
       "buzzScore": 99,
       "ytHits": 43,
-      "webHits": 25
+      "webHits": 24
     },
     {
       "rank": 2,
@@ -641,7 +641,7 @@
       "rank": 5,
       "id": "s-3",
       "name": "宮崎山形屋（百貨地下銘菓街）",
-      "buzzScore": 80,
+      "buzzScore": 81,
       "ytHits": 7,
       "webHits": 3
     },
@@ -657,8 +657,8 @@
       "rank": 7,
       "id": "s-10",
       "name": "高千穂がまだせ市場（鬼八の蔵）",
-      "buzzScore": 68,
-      "ytHits": 5,
+      "buzzScore": 69,
+      "ytHits": 6,
       "webHits": 1
     },
     {
@@ -835,6 +835,14 @@
     },
     {
       "rank": 9,
+      "id": "sv-6",
+      "name": "宮崎縣吉祥物「宮崎犬（みやざき犬）」周邊雜貨",
+      "buzzScore": 68,
+      "ytHits": 0,
+      "webHits": 2
+    },
+    {
+      "rank": 10,
       "id": "sv-10",
       "name": "飫肥杉（おびすぎ）香氛木片・手作筷與木質明信片",
       "buzzScore": 66,
@@ -842,20 +850,12 @@
       "webHits": 0
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "sv-1",
       "name": "宮崎限定「椰蛋樹（ナッシー）」寶可夢聯名周邊",
       "buzzScore": 64,
       "ytHits": 1,
       "webHits": 0
-    },
-    {
-      "rank": 11,
-      "id": "sv-6",
-      "name": "宮崎縣吉祥物「宮崎犬（みやざき犬）」周邊雜貨",
-      "buzzScore": 63,
-      "ytHits": 0,
-      "webHits": 1
     },
     {
       "rank": 12,

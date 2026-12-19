@@ -6789,7 +6789,8 @@
     "length": "13:07",
     "published": "1 年前",
     "queries": [
-      "宮崎 機場 伴手禮"
+      "宮崎 機場 伴手禮",
+      "宮崎 自由行 攻略"
     ],
     "tags": [
       "shopping",
@@ -14233,9 +14234,12 @@
     "length": "7:10",
     "published": "10 天前",
     "queries": [
-      "宮崎 旅遊 2026"
+      "宮崎 旅遊 2026",
+      "Miyazaki shopping souvenirs Japan"
     ],
-    "tags": []
+    "tags": [
+      "shopping"
+    ]
   },
   {
     "id": "ySxg8tLW4Xs",
@@ -14302,6 +14306,65 @@
     "tags": [
       "shopping",
       "karamen"
+    ]
+  },
+  {
+    "id": "wSPDAqiSLGc",
+    "title": "冷や汁が美味しすぎる！宮崎グルメ&空港を堪能【JALサ部☆サブチャン和田さんの好きな宮崎！】",
+    "channel": "旅好きくまこ",
+    "views": "觀看次數：217次",
+    "length": "13:59",
+    "published": "9 個月前",
+    "queries": [
+      "宮崎空港 お土産 グルメ"
+    ],
+    "tags": [
+      "shopping",
+      "karamen"
+    ]
+  },
+  {
+    "id": "q7LAKoNVO2U",
+    "title": "【宮崎の絶景】高千穂峡を夫婦で散策！真名井の滝と鬼八の力石、駐車場・帰りのシャトルバスも紹介！",
+    "channel": "かつさんだがね",
+    "views": "觀看次數：56次",
+    "length": "8:21",
+    "published": "18 小時前",
+    "queries": [
+      "高千穂 お土産 グルメ"
+    ],
+    "tags": [
+      "shopping",
+      "takachiho",
+      "karamen"
+    ]
+  },
+  {
+    "id": "K7zmxckehVU",
+    "title": "4K Japan Walk 🇯🇵 Miyazaki Autumn Walking Tour | November 2024",
+    "channel": "4K Walking Travel",
+    "views": "觀看次數：1,873次",
+    "length": "1:06:28",
+    "published": "2 年前",
+    "queries": [
+      "Miyazaki shopping souvenirs Japan"
+    ],
+    "tags": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "t5vsf5KlkyI",
+    "title": "2026九州自駕旅行Vol.2熊本～宮崎篇、2026年九州ロードトリップ Vol.2 熊本～宮崎編、2026 Kyushu Road Trip Vol.2 Kumamoto ~ Miyazaki",
+    "channel": "陳小穎",
+    "views": "觀看次數：102次",
+    "length": "24:23",
+    "published": "4 個月前",
+    "queries": [
+      "宮崎 旅遊 2026"
+    ],
+    "tags": [
+      "drive"
     ]
   }
 ]
