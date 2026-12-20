@@ -441,13 +441,15 @@
     "queries": [
       "宮崎 自由行",
       "宮崎 4天3夜",
-      "宮崎 4天3夜 行程"
+      "宮崎 4天3夜 行程",
+      "延岡 辛麵 南蠻雞 旅遊"
     ],
     "tags": [
       "takachiho",
       "hyuga",
       "karamen",
-      "drive"
+      "drive",
+      "nanban"
     ]
   },
   {
@@ -1914,12 +1916,15 @@
     "length": "7:51",
     "published": "9 年前",
     "queries": [
-      "宮崎牛 南蠻雞 地雞"
+      "宮崎牛 南蠻雞 地雞",
+      "延岡 辛麵 南蠻雞 旅遊"
     ],
     "tags": [
       "beef",
       "nanban",
-      "jidori"
+      "jidori",
+      "hyuga",
+      "karamen"
     ]
   },
   {
@@ -14362,6 +14367,190 @@
     "published": "4 個月前",
     "queries": [
       "宮崎 旅遊 2026"
+    ],
+    "tags": [
+      "drive"
+    ]
+  },
+  {
+    "id": "DwZ4Gmcvf_U",
+    "title": "商場百幾蚊食「日本一」宮崎牛？鑽石山兩間人氣和牛店實測！香港超罕見「辣椒肉」＋自助沙律吧任食真係抵？壽喜燒 vs 熱石鐵板▲【2026搵食速報】 [中字] #雅軒",
+    "channel": "雅軒Ngahin",
+    "views": "觀看次數：17,340次",
+    "length": "11:21",
+    "published": "16 小時前",
+    "queries": [
+      "宮崎 美食 推薦"
+    ],
+    "tags": [
+      "shopping",
+      "beef",
+      "karamen"
+    ]
+  },
+  {
+    "id": "AXKdWlmM1ik",
+    "title": "2017年夏 九洲南第五集 宮崎 日南海岸 青島神社 鬼之洗衫板 鵜戶神宮",
+    "channel": "Kuri Maru",
+    "views": "觀看次數：2,819次",
+    "length": "8:49",
+    "published": "9 年前",
+    "queries": [
+      "青島神社 日南海岸 旅遊"
+    ],
+    "tags": [
+      "aoshima",
+      "nichinan",
+      "udo"
+    ]
+  },
+  {
+    "id": "mHP3qU2k0tQ",
+    "title": "【宮崎グルメ旅行】男の延岡2泊3日一人旅行4K　#宮崎 #宮崎グルメ #延岡 #高千穂",
+    "channel": "旅行のペロ",
+    "views": "觀看次數：75,210次",
+    "length": "32:35",
+    "published": "5 年前",
+    "queries": [
+      "延岡 辛麵 南蠻雞 旅遊"
+    ],
+    "tags": [
+      "takachiho",
+      "hyuga",
+      "nanban",
+      "karamen"
+    ]
+  },
+  {
+    "id": "OzNGSXvvcx8",
+    "title": "延岡で1日グルメと観光【延岡企業誘致】鮎料理・チキン南蛮・観光・旅行",
+    "channel": "ケニチkenichi",
+    "views": "觀看次數：27,476次",
+    "length": "16:04",
+    "published": "3 年前",
+    "queries": [
+      "延岡 辛麵 南蠻雞 旅遊"
+    ],
+    "tags": [
+      "hyuga",
+      "nanban",
+      "karamen"
+    ]
+  },
+  {
+    "id": "v_awGs_33ZI",
+    "title": "【日本九州登山】俯瞰900m震撼火山口＆抹茶碗大浪池！蝦野高原→韓國岳→大浪池東線縱走｜空拍紀錄",
+    "channel": "R&B 行旅紀錄",
+    "views": "觀看次數：124次",
+    "length": "24:42",
+    "published": "4 天前",
+    "queries": [
+      "都城 蝦野高原 霧島 宮崎"
+    ],
+    "tags": [
+      "west_kirishima"
+    ]
+  },
+  {
+    "id": "Z-2zL8Ea71w",
+    "title": "60. 宮崎えびの高原周辺旅行①えびの高原散策。野生の鹿に遭遇。温泉の湯が小川を流れる。미야자키 에비노고원주변여행.①에비노고원 산책. 야생 사슴을 만난다. 온천물이 시내를 흐른다",
+    "channel": "히데키 오빠ヒデキオッパ",
+    "views": "觀看次數：4,013次",
+    "length": "13:55",
+    "published": "5 年前",
+    "queries": [
+      "都城 蝦野高原 霧島 宮崎"
+    ],
+    "tags": [
+      "west_kirishima",
+      "hotel"
+    ]
+  },
+  {
+    "id": "rtkgNRsHvoI",
+    "title": "【宮崎観光】　えびの高原ドライブ",
+    "channel": "よんごひんごTV",
+    "views": "觀看次數：6,377次",
+    "length": "8:38",
+    "published": "4 年前",
+    "queries": [
+      "都城 蝦野高原 霧島 宮崎"
+    ],
+    "tags": [
+      "west_kirishima",
+      "drive"
+    ]
+  },
+  {
+    "id": "pTBGW0MVuvE",
+    "title": "Hiking Vlog：強風と濃霧と積雪の韓国岳を黙々と登る（宮崎県えびの市 えびの高原）",
+    "channel": "Hideo Takehara",
+    "views": "觀看次數：532次",
+    "length": "23:50",
+    "published": "1 年前",
+    "queries": [
+      "都城 蝦野高原 霧島 宮崎"
+    ],
+    "tags": [
+      "west_kirishima"
+    ]
+  },
+  {
+    "id": "-rmM8VTamTU",
+    "title": "霧島スカイライン紅葉ドライブ霧島神宮から古宮址を眺望後足湯の駅えびの高原へ・鹿児島県・宮崎県・くるま泊の旅",
+    "channel": "工房りっちゃん",
+    "views": "觀看次數：1,496次",
+    "length": "21:55",
+    "published": "8 年前",
+    "queries": [
+      "都城 蝦野高原 霧島 宮崎"
+    ],
+    "tags": [
+      "west_kirishima",
+      "drive"
+    ]
+  },
+  {
+    "id": "RbUAJvcNjv8",
+    "title": "【宮崎観光】まるで異世界！宮崎県一人旅でコスパ最強グルメと神秘的な絶景を発見しました｜宮崎旅行｜児湯郡",
+    "channel": "bien旅行🤧国内旅行Vlogと観光スポット紹介",
+    "views": "觀看次數：12,338次",
+    "length": "30:33",
+    "published": "19 小時前",
+    "queries": [
+      "宮崎 観光 2025 おすすめ",
+      "宮崎 旅行 3泊4日 vlog"
+    ],
+    "tags": [
+      "karamen",
+      "drive"
+    ]
+  },
+  {
+    "id": "F9n2Ku5-ns4",
+    "title": "【宮崎観光】冬の宮崎旅行でグルメと観光を巡る！ドライブ旅行｜宮崎市｜日向市",
+    "channel": "bien旅行🤧国内旅行Vlogと観光スポット紹介",
+    "views": "觀看次數：47,750次",
+    "length": "24:18",
+    "published": "1 年前",
+    "queries": [
+      "宮崎 観光 2025 おすすめ"
+    ],
+    "tags": [
+      "hyuga",
+      "karamen",
+      "drive"
+    ]
+  },
+  {
+    "id": "Frf-1EVVIio",
+    "title": "【宮崎女子旅】全部大当たり！の2泊３日",
+    "channel": "かわさき",
+    "views": "觀看次數：20,519次",
+    "length": "19:31",
+    "published": "3 天前",
+    "queries": [
+      "宮崎 旅行 3泊4日 vlog"
     ],
     "tags": [
       "drive"
