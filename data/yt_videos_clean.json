@@ -337,7 +337,8 @@
       "宮崎 自駕 旅遊",
       "宮崎車站 AMU PLAZA 逛街",
       "宮崎 旅遊 2026",
-      "宮崎 4天3夜 行程"
+      "宮崎 4天3夜 行程",
+      "宮崎 旅遊 2025"
     ],
     "tags": [
       "karamen",
@@ -466,7 +467,8 @@
       "宮崎車站 AMU PLAZA 逛街",
       "宮崎 自由行 攻略",
       "宮崎 旅遊 2026",
-      "宮崎 4天3夜 行程"
+      "宮崎 4天3夜 行程",
+      "宮崎 旅遊 2025"
     ],
     "tags": [
       "drive",
@@ -506,7 +508,8 @@
       "宮崎 購物 逛街",
       "宮崎 旅遊 2025",
       "宮崎 自由行 攻略",
-      "宮崎 4天3夜 行程"
+      "宮崎 4天3夜 行程",
+      "宮崎 旅遊 2026"
     ],
     "tags": [
       "aoshima",
@@ -1899,14 +1902,16 @@
       "宮崎牛 南蠻雞 地雞",
       "宮崎 購物 逛街",
       "宮崎 旅遊 2026",
-      "宮崎車站 AMU PLAZA 逛街"
+      "宮崎車站 AMU PLAZA 逛街",
+      "宮崎 自由行 攻略"
     ],
     "tags": [
       "beef",
       "nanban",
       "jidori",
       "karamen",
-      "shopping"
+      "shopping",
+      "drive"
     ]
   },
   {
@@ -3128,7 +3133,8 @@
       "宮崎 観光 おすすめ",
       "宮崎 グルメ ランチ",
       "宮崎 観光 2025 おすすめ",
-      "宮崎空港 お土産 グルメ"
+      "宮崎空港 お土産 グルメ",
+      "宮崎 旅遊 2025"
     ],
     "tags": [
       "karamen",
@@ -11018,7 +11024,9 @@
     "published": "1 年前",
     "queries": [
       "宮崎 美食 推薦",
-      "宮崎 購物 逛街"
+      "宮崎 購物 逛街",
+      "宮崎 旅遊 2025",
+      "宮崎 旅遊 2026"
     ],
     "tags": [
       "karamen",
@@ -12162,7 +12170,8 @@
     "queries": [
       "Miyazaki Japan travel vlog",
       "宮崎 購物 逛街",
-      "宮崎 4天3夜 行程"
+      "宮崎 4天3夜 行程",
+      "宮崎 旅遊 2026"
     ],
     "tags": [
       "shopping",
@@ -13606,7 +13615,8 @@
     "length": "20:27",
     "published": "1 天前",
     "queries": [
-      "宮崎 旅行 3泊4日 vlog"
+      "宮崎 旅行 3泊4日 vlog",
+      "宮崎 旅遊 2026"
     ],
     "tags": [
       "drive"
@@ -14567,7 +14577,9 @@
     "length": "12:18",
     "published": "3 週前",
     "queries": [
-      "宮崎 購物 逛街"
+      "宮崎 購物 逛街",
+      "宮崎 旅遊 2025",
+      "宮崎 旅遊 2026"
     ],
     "tags": [
       "shopping"
@@ -14615,6 +14627,132 @@
     ],
     "tags": [
       "shopping"
+    ]
+  },
+  {
+    "id": "e9t3KOEwphw",
+    "title": "【宮崎グルメ旅行】男の日南・宮崎市2泊3日グルメ旅行4K　#宮崎 #宮崎グルメ #日南 #飫肥 #串間市",
+    "channel": "旅行のペロ",
+    "views": "觀看次數：36,609次",
+    "length": "31:21",
+    "published": "4 年前",
+    "queries": [
+      "日南 飫肥 食べ歩き お土産"
+    ],
+    "tags": [
+      "shopping",
+      "nichinan",
+      "obi",
+      "karamen"
+    ]
+  },
+  {
+    "id": "dqpxsoUq5lY",
+    "title": "霧島《宮崎限定》 ほんかくー夜なべ談議 in みやこのじょう なんこ大会　ムービー",
+    "channel": "霧島チャンネル",
+    "views": "觀看次數：1,505次",
+    "length": "3:15",
+    "published": "8 年前",
+    "queries": [
+      "宮崎 焼酎 霧島 工場"
+    ],
+    "tags": [
+      "shopping",
+      "west_kirishima"
+    ]
+  },
+  {
+    "id": "hgkWCeJfILE",
+    "title": "九州全攻略｜南九州、北九州必玩景點｜福岡、由布院、別府、高千穗峽、鹿兒島、長崎、軍艦島、佐賀、佐世保、熊本",
+    "channel": "I’m Fang",
+    "views": "觀看次數：530,831次",
+    "length": "16:00",
+    "published": "2 年前",
+    "queries": [
+      "宮崎 旅遊 2025"
+    ],
+    "tags": [
+      "takachiho",
+      "drive"
+    ]
+  },
+  {
+    "id": "RI25irDxuTw",
+    "title": "⁴ᴷ Miyazaki: Miyazaki Station (宮崎県: 宮崎駅) - Japan Walking Tour (March, 2026)",
+    "channel": "街撮りch",
+    "views": "觀看次數：11,790次",
+    "length": "1:00:19",
+    "published": "8 個月前",
+    "queries": [
+      "宮崎 旅遊 2025"
+    ],
+    "tags": []
+  },
+  {
+    "id": "uvJA9ZJnLS8",
+    "title": "人生第一次去日本🇯🇵機場找一個日本人當導遊？👀宮崎景點真的超級美😍入口即化的宮崎牛絕對不能錯過🤤【娜嗚扣零 日本宮崎之旅】#14 Japan Miyazaki Travel Vlog",
+    "channel": "臺灣尋奇",
+    "views": "觀看次數：289,651次",
+    "length": "32:55",
+    "published": "1 年前",
+    "queries": [
+      "宮崎 旅遊 2025"
+    ],
+    "tags": [
+      "beef"
+    ]
+  },
+  {
+    "id": "EEBvmg8rSoM",
+    "title": "Golf vlog｜開箱NT$3萬日本宮崎高爾夫團⛳️打完不想回台灣了🤩…",
+    "channel": "Lylice’s Par-Tee",
+    "views": "觀看次數：7,944次",
+    "length": "11:36",
+    "published": "4 週前",
+    "queries": [
+      "宮崎 旅遊 2025"
+    ],
+    "tags": []
+  },
+  {
+    "id": "6Go3ueB4X9k",
+    "title": "街頭演説 in宮崎市アミュひろば前 ひろゆき＆泉房穂(12月21日16:30〜17:30)",
+    "channel": "そのまんま宮崎",
+    "views": "觀看次數：56,213次",
+    "length": "41:25",
+    "published": "19 小時前",
+    "queries": [
+      "宮崎 旅遊 2026"
+    ],
+    "tags": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "WlUwFMA_C9I",
+    "title": "【宮崎vlog】九州獨旅連載ep1/女子獨旅Day1/ 宮崎必吃？！",
+    "channel": "Chialing channel",
+    "views": "觀看次數：3,466次",
+    "length": "10:06",
+    "published": "1 年前",
+    "queries": [
+      "宮崎 旅遊 2026"
+    ],
+    "tags": []
+  },
+  {
+    "id": "O4RpkGnjNz0",
+    "title": "【宮崎観光】まるで異世界！宮崎県のグルメと観光スポットを巡るドライブ旅行が最高すぎた｜宮崎1人旅行",
+    "channel": "bien旅行🤧国内旅行Vlogと観光スポット紹介",
+    "views": "觀看次數：47,410次",
+    "length": "42:22",
+    "published": "9 天前",
+    "queries": [
+      "宮崎 旅遊 2026"
+    ],
+    "tags": [
+      "karamen",
+      "drive"
     ]
   }
 ]
