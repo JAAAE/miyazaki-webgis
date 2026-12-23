@@ -46,7 +46,8 @@
       "宮崎 自由行 攻略",
       "宮崎 4天3夜 行程",
       "宮崎 自駕 旅遊",
-      "宮崎 美食 推薦"
+      "宮崎 美食 推薦",
+      "青島神社 日南海岸 旅遊"
     ],
     "tags": [
       "takachiho",
@@ -1756,7 +1757,8 @@
       "日南海岸 鵜戶神宮 摩艾",
       "宮崎 旅行 3泊4日",
       "宮崎 購物 逛街",
-      "宮崎 4天3夜 行程"
+      "宮崎 4天3夜 行程",
+      "青島神社 日南海岸 旅遊"
     ],
     "tags": [
       "aoshima",
@@ -2964,7 +2966,8 @@
     "length": "13:52",
     "published": "2 年前",
     "queries": [
-      "宮崎 旅行 vlog"
+      "宮崎 旅行 vlog",
+      "宮崎 旅行 3泊4日 vlog"
     ],
     "tags": [
       "drive"
@@ -12924,12 +12927,14 @@
     "length": "10:39",
     "published": "6 天前",
     "queries": [
-      "宮崎空港 お土産 グルメ"
+      "宮崎空港 お土産 グルメ",
+      "延岡 辛麵 南蠻雞 旅遊"
     ],
     "tags": [
       "shopping",
       "hyuga",
-      "karamen"
+      "karamen",
+      "nanban"
     ]
   },
   {
@@ -13032,7 +13037,8 @@
     "length": "14:54",
     "published": "1 年前",
     "queries": [
-      "Miyazaki shopping souvenirs Japan"
+      "Miyazaki shopping souvenirs Japan",
+      "Miyazaki Japan travel vlog"
     ],
     "tags": [
       "shopping"
@@ -13046,7 +13052,8 @@
     "length": "30:56",
     "published": "4 年前",
     "queries": [
-      "Miyazaki shopping souvenirs Japan"
+      "Miyazaki shopping souvenirs Japan",
+      "Miyazaki Japan travel vlog"
     ],
     "tags": [
       "shopping"
@@ -14365,7 +14372,8 @@
     "length": "1:06:28",
     "published": "2 年前",
     "queries": [
-      "Miyazaki shopping souvenirs Japan"
+      "Miyazaki shopping souvenirs Japan",
+      "Miyazaki Japan travel vlog"
     ],
     "tags": [
       "shopping"
@@ -14379,7 +14387,8 @@
     "length": "24:23",
     "published": "4 個月前",
     "queries": [
-      "宮崎 旅遊 2026"
+      "宮崎 旅遊 2026",
+      "宮崎 自駕 旅遊"
     ],
     "tags": [
       "drive"
@@ -14754,5 +14763,76 @@
       "karamen",
       "drive"
     ]
+  },
+  {
+    "id": "yZdeDooPEO4",
+    "title": "【宮崎散策】夫婦圓滿青島神社 日南陽光花園摩艾石像",
+    "channel": "胚比與彈寶的幸福散策",
+    "views": "觀看次數：32次",
+    "length": "19:05",
+    "published": "2 天前",
+    "queries": [
+      "青島神社 日南海岸 旅遊"
+    ],
+    "tags": [
+      "aoshima",
+      "nichinan",
+      "moai"
+    ]
+  },
+  {
+    "id": "y6rNW149Z68",
+    "title": "チキン南蛮の旅　延岡・日向　日向坂46の聖地　願いが叶うクルスの海　都濃神社　大御神社",
+    "channel": "かっさ channel",
+    "views": "觀看次數：166次",
+    "length": "20:07",
+    "published": "1 天前",
+    "queries": [
+      "延岡 辛麵 南蠻雞 旅遊"
+    ],
+    "tags": [
+      "hyuga",
+      "nanban",
+      "karamen"
+    ]
+  },
+  {
+    "id": "hVi8YwFqe4w",
+    "title": "ワーゲンバスで日本一周『宮崎県』えびの高原から『鹿児島県』霧島温泉贅沢ガイドのおすすめSP VANLIFE ep.12",
+    "channel": "TRIPPEeER'S トリッパーズ",
+    "views": "觀看次數：713次",
+    "length": "11:14",
+    "published": "3 年前",
+    "queries": [
+      "都城 蝦野高原 霧島 宮崎"
+    ],
+    "tags": [
+      "west_kirishima",
+      "hotel"
+    ]
+  },
+  {
+    "id": "ZQBfOy9cuGs",
+    "title": "[Trip vlog] A winter trip to my husband's hometown, Miyazaki",
+    "channel": "日々を楽しむ",
+    "views": "觀看次數：564次",
+    "length": "30:40",
+    "published": "1 年前",
+    "queries": [
+      "Miyazaki Japan travel vlog"
+    ],
+    "tags": []
+  },
+  {
+    "id": "8BeYkFhkwfk",
+    "title": "traveling SOLO in Fukuoka & Miyazaki prefecture day tour! 🎐 | Cocoy Diaries",
+    "channel": "Cocoy Diaries",
+    "views": "觀看次數：47,014次",
+    "length": "49:47",
+    "published": "8 個月前",
+    "queries": [
+      "Miyazaki Japan travel vlog"
+    ],
+    "tags": []
   }
 ]
