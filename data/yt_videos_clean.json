@@ -7212,7 +7212,8 @@
     "queries": [
       "宮崎 お土産 おすすめ",
       "宮崎 お土産 ランキング",
-      "宮崎空港 お土産 グルメ"
+      "宮崎空港 お土産 グルメ",
+      "宮崎 機場 伴手禮"
     ],
     "tags": [
       "shopping",
@@ -8388,7 +8389,9 @@
     "published": "5 年前",
     "queries": [
       "宮崎空港 お土産 グルメ",
-      "宮崎 機場 伴手禮"
+      "宮崎 機場 伴手禮",
+      "宮崎 お土産 おすすめ",
+      "宮崎 お土産 ランキング"
     ],
     "tags": [
       "shopping",
@@ -14118,7 +14121,8 @@
     "published": "8 天前",
     "queries": [
       "宮崎 機場 伴手禮",
-      "宮崎 自駕 旅遊"
+      "宮崎 自駕 旅遊",
+      "宮崎車站 AMU PLAZA 逛街"
     ],
     "tags": [
       "shopping",
@@ -14834,5 +14838,63 @@
       "Miyazaki Japan travel vlog"
     ],
     "tags": []
+  },
+  {
+    "id": "1wgdVGVr8js",
+    "title": "宮崎県宮崎市のイオンモール宮崎から宮崎港フェリーターミナルまでの道のり",
+    "channel": "PandaAce",
+    "views": "觀看次數：330次",
+    "length": "1:51",
+    "published": "1 年前",
+    "queries": [
+      "宮崎 AEON MALL 購物"
+    ],
+    "tags": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "bKM0NzlYep0",
+    "title": "クリスマス気分全開！#宮崎駅 前がキラキラ！2026.12.22 #アミュプラザ広場 イルミネーション(宮崎市)  #宮崎イルミネーション #宮崎の夜景 #クリスマスイルミネーション",
+    "channel": "みやざき時々チャンネル (YMD880)",
+    "views": "觀看次數：161次",
+    "length": "3:13",
+    "published": "20 小時前",
+    "queries": [
+      "宮崎車站 AMU PLAZA 逛街"
+    ],
+    "tags": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "d-lCW9Uql8Y",
+    "title": "イベント盛りだくさん！イオンモール宮崎20th PARTYで旬のアイテムをお得にゲット！　2025年3月19日（水）「4時どき！」",
+    "channel": "【公式】UMKテレビ宮崎",
+    "views": "觀看次數：3,074次",
+    "length": "7:19",
+    "published": "1 年前",
+    "queries": [
+      "宮崎 ショッピング モール"
+    ],
+    "tags": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "aQVvFHtgiFk",
+    "title": "宮崎2日目、きっちょううどんとはにわ園、夜はスーパー弁当1,246円｜RANTAU",
+    "channel": "Molly - Japanese traveler",
+    "views": "觀看次數：15次",
+    "length": "1:12:06",
+    "published": "8 小時前",
+    "queries": [
+      "宮崎 ショッピング モール"
+    ],
+    "tags": [
+      "shopping",
+      "miyazakijingu",
+      "karamen"
+    ]
   }
 ]
