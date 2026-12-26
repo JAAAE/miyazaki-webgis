@@ -14599,10 +14599,12 @@
     "queries": [
       "宮崎 購物 逛街",
       "宮崎 旅遊 2025",
-      "宮崎 旅遊 2026"
+      "宮崎 旅遊 2026",
+      "宮崎 美食 推薦"
     ],
     "tags": [
-      "shopping"
+      "shopping",
+      "karamen"
     ]
   },
   {
@@ -14931,6 +14933,92 @@
       "宮崎 旅遊 2026"
     ],
     "tags": [
+      "aoshima"
+    ]
+  },
+  {
+    "id": "GWDKocyKzj4",
+    "title": "【1泊2日/宮崎旅行②】青島神社がめっちゃ楽しい！",
+    "channel": "Rui Travel / OL週末旅",
+    "views": "觀看次數：980次",
+    "length": "13:22",
+    "published": "4 年前",
+    "queries": [
+      "青島神社 日南海岸 旅遊"
+    ],
+    "tags": [
+      "aoshima",
+      "nichinan"
+    ]
+  },
+  {
+    "id": "K9NFVDgujPU",
+    "title": "20261206日本九州宮崎縣-日向岬・馬ヶ背",
+    "channel": "小白的雲庭 Shiro's fairy garden",
+    "views": "觀看次數：3次",
+    "length": "4:32",
+    "published": "1 小時前",
+    "queries": [
+      "日向市 馬背 祈願之海 旅遊"
+    ],
+    "tags": [
+      "hyuga"
+    ]
+  },
+  {
+    "id": "pAgBnx6cYvk",
+    "title": "第2日目、日向市の馬ケ背と、願いが叶うクルスの海などへ 【秋の九州、ぶらりキャンカー旅】",
+    "channel": "土佐諸々",
+    "views": "觀看次數：116次",
+    "length": "26:06",
+    "published": "4 天前",
+    "queries": [
+      "日向市 馬背 祈願之海 旅遊"
+    ],
+    "tags": [
+      "hyuga"
+    ]
+  },
+  {
+    "id": "yt4YV1NZoUE",
+    "title": "どげんかせんといかん！小林・えびの・高原",
+    "channel": "そのまんま宮崎",
+    "views": "觀看次數：33,026次",
+    "length": "8:33",
+    "published": "17 小時前",
+    "queries": [
+      "都城 蝦野高原 霧島 宮崎"
+    ],
+    "tags": [
+      "west_kirishima"
+    ]
+  },
+  {
+    "id": "aHzVSZsKk_I",
+    "title": "九州の絶景スポットご存じですか？霧島連山の紅葉絶景4選！（矢岳高原・えびの高原・六観音御池・大浪池） / Autumn leaves at Mt. Kirishima ( Japan ) [ 4K ]",
+    "channel": "HealingJapanTV",
+    "views": "觀看次數：1,570次",
+    "length": "9:10",
+    "published": "1 年前",
+    "queries": [
+      "都城 蝦野高原 霧島 宮崎"
+    ],
+    "tags": [
+      "west_kirishima"
+    ]
+  },
+  {
+    "id": "CT14C-dd9JU",
+    "title": "A Day In Miyazaki: Takachiho, Udo Shrine & Aoshima Island | Japan Travel",
+    "channel": "Leap Across The World",
+    "views": "觀看次數：12,999次",
+    "length": "5:27",
+    "published": "6 年前",
+    "queries": [
+      "Miyazaki Japan travel vlog"
+    ],
+    "tags": [
+      "takachiho",
       "aoshima"
     ]
   }
