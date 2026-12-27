@@ -561,7 +561,8 @@
       "宮崎 4天3夜 行程",
       "宮崎 自由行 攻略",
       "延岡 辛麵 南蠻雞 旅遊",
-      "青島神社 日南海岸 旅遊"
+      "青島神社 日南海岸 旅遊",
+      "宮崎 紀念品 土產"
     ],
     "tags": [
       "takachiho",
@@ -572,7 +573,8 @@
       "nanban",
       "karamen",
       "drive",
-      "hyuga"
+      "hyuga",
+      "shopping"
     ]
   },
   {
@@ -610,7 +612,8 @@
       "宮崎 旅遊 2025",
       "宮崎 4天3夜 行程",
       "青島神社 日南海岸 旅遊",
-      "宮崎 購物 逛街"
+      "宮崎 購物 逛街",
+      "宮崎 紀念品 土產"
     ],
     "tags": [
       "aoshima",
@@ -7082,7 +7085,8 @@
     "queries": [
       "宮崎 起司饅頭 甜點 伴手禮",
       "宮崎 お土産 おすすめ",
-      "宮崎 お土産 ランキング"
+      "宮崎 お土産 ランキング",
+      "宮崎 紀念品 土產"
     ],
     "tags": [
       "shopping",
@@ -7199,7 +7203,8 @@
     "length": "11:23",
     "published": "2 年前",
     "queries": [
-      "宮崎 お土産 おすすめ"
+      "宮崎 お土産 おすすめ",
+      "宮崎 紀念品 土產"
     ],
     "tags": [
       "shopping"
@@ -7302,7 +7307,8 @@
     "queries": [
       "宮崎 お土産 おすすめ",
       "宮崎 お土産 ランキング",
-      "宮崎空港 お土産 グルメ"
+      "宮崎空港 お土産 グルメ",
+      "宮崎 紀念品 土產"
     ],
     "tags": [
       "shopping",
@@ -7700,7 +7706,8 @@
     "length": "25:31",
     "published": "3 年前",
     "queries": [
-      "宮崎 購物 逛街"
+      "宮崎 購物 逛街",
+      "宮崎 紀念品 土產"
     ],
     "tags": [
       "shopping",
@@ -11038,7 +11045,8 @@
       "宮崎 美食 推薦",
       "宮崎 購物 逛街",
       "宮崎 旅遊 2025",
-      "宮崎 旅遊 2026"
+      "宮崎 旅遊 2026",
+      "宮崎車站 AMU PLAZA 逛街"
     ],
     "tags": [
       "karamen",
@@ -15020,6 +15028,93 @@
     "tags": [
       "takachiho",
       "aoshima"
+    ]
+  },
+  {
+    "id": "UgD1SqWopwA",
+    "title": "宮崎は、惹かれる店が多すぎる。｜ミヤザキグルメガイド",
+    "channel": "ogata ck",
+    "views": "觀看次數：19次",
+    "length": "0:16",
+    "published": "1 天前",
+    "queries": [
+      "宮崎 紀念品 土產"
+    ],
+    "tags": [
+      "shopping",
+      "karamen"
+    ]
+  },
+  {
+    "id": "uSJbHhP7UdE",
+    "title": "【宮崎市内どこ見ればいい問題】PV開催｜チキン南蛮発祥の店おぐら行列スゴイ！|宮崎駅｜アミュプラザ屋上｜交通神社｜宮崎県庁｜物産館KONNE｜まつりみやざき｜ギラヴァンツ北九州VSテゲバジャーロ宮崎",
+    "channel": "とりお",
+    "views": "觀看次數：5,324次",
+    "length": "12:58",
+    "published": "9 個月前",
+    "queries": [
+      "宮崎車站 AMU PLAZA 逛街"
+    ],
+    "tags": [
+      "shopping",
+      "nanban"
+    ]
+  },
+  {
+    "id": "lh6EJYyM3Dw",
+    "title": "⁴ᴷ Miyazaki: Miyazaki Station (宮崎県: 宮崎駅) - Japan Walking Tour (February, 2025)",
+    "channel": "街撮りch",
+    "views": "觀看次數：36,961次",
+    "length": "1:00:09",
+    "published": "1 年前",
+    "queries": [
+      "宮崎車站 AMU PLAZA 逛街"
+    ],
+    "tags": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "JtSnemnbaA8",
+    "title": "雨の日のアミュプラザみやざき イルミネーション2026.11.27 宮崎市",
+    "channel": "みやざき時々チャンネル (YMD880)",
+    "views": "觀看次數：275次",
+    "length": "1:52",
+    "published": "4 週前",
+    "queries": [
+      "宮崎車站 AMU PLAZA 逛街"
+    ],
+    "tags": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "dAWNvK7NsSY",
+    "title": "【宮崎】饅頭なのにチーズ？「チーズ饅頭」｜日本全国旅食堂",
+    "channel": "日本全国旅食堂",
+    "views": "觀看次數：30次",
+    "length": "3:35",
+    "published": "4 天前",
+    "queries": [
+      "宮崎 起司饅頭 甜點 伴手禮"
+    ],
+    "tags": [
+      "shopping",
+      "karamen"
+    ]
+  },
+  {
+    "id": "cDLAaLeMgvE",
+    "title": "イオンモール宮崎 増床リニューアルグランドオープン （2018 0316）",
+    "channel": "homegoha",
+    "views": "觀看次數：3,225次",
+    "length": "10:03",
+    "published": "7 年前",
+    "queries": [
+      "宮崎 ショッピング モール"
+    ],
+    "tags": [
+      "shopping"
     ]
   }
 ]

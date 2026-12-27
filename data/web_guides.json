@@ -110,72 +110,6 @@
     "addedDate": "2026-11-21"
   },
   {
-    "id": "wg-160",
-    "title": "宮崎牛成為奧斯卡獎晚宴常規食材",
-    "category": "food",
-    "region": "全宮崎縣",
-    "summary": "每日自動彙整自「共同網」之宮崎在地美食最新網頁情報（刊載日 2026-03-16）。",
-    "highlights": "共同網｜自動彙整最新情報",
-    "source": "共同網",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yMWR0cTg2Mk1mczVNRHNJWm8tTVdYZkVPM0FzMzN3b28wVHJKUXYwOVFsN3E2VmFhbnV2N3hEck4wQTlFbkd3NXFxSGJKeHZ4QmdTUnd1MA?oc=5",
-    "addedDate": "2026-12-08"
-  },
-  {
-    "id": "wg-161",
-    "title": "鐵板神話✨宮崎牛鮑魚太銷魂！🤤",
-    "category": "food",
-    "region": "全宮崎縣",
-    "summary": "每日自動彙整自「U Lifestyle」之宮崎在地美食最新網頁情報（刊載日 2026-03-20）。",
-    "highlights": "U Lifestyle｜自動彙整最新情報",
-    "source": "U Lifestyle",
-    "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOSzlwc1BXRHZEajM2ck92ODZtdVlYVE9hVUpDcEFlNVZDTnVBMTA2TXYzY1dVOFJjUzdpMEszbnhHeVRzV1N3MldWYkJkM0Z1ZkdUYTZUZVRIUGdUc0Fnd2lMRVItNGxwYlY2RzhaV0xhcUNSaXBhaEVFZkxqcmVrbVpac1ZYUHpydXhmYVpzWUs1ai1xNDRVcDktdVRTYml3bkVTT2hLQTVLOGxnR1hWYndlRWVhZnFOVzRBdkk3MkNSMjY3b3Mya3Fab0RsbU9IVllaU0pZY1Z2VUhsWVBIRlNMWktfeG1xdzdHVkZuYTVUVnVqMHFNSFVrT0R1ZFV1ZlVKVUtsbDk0NktRV0thelRkd0twRUs3bEdiTm1PeF9WOEkyRnlhdHdKSmRFY1hlSDF3ZlJCNkwwYTM2X0VIQ2JURXFnR2Jwa3dwR3VNT01sdUUtWmc?oc=5",
-    "addedDate": "2026-12-08"
-  },
-  {
-    "id": "wg-162",
-    "title": "【日本九州景點】2024 宮崎高千穗峽一日遊：划船、千穗之家元祖流水麵",
-    "category": "travel",
-    "region": "高千穗町",
-    "summary": "每日自動彙整自「美奈子的微旅行」之宮崎旅遊景點最新網頁情報（刊載日 2023-07-01）。",
-    "highlights": "美奈子的微旅行｜自動彙整最新情報",
-    "source": "美奈子的微旅行",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBad0Y1NWZsSjdWZVU0bVBsbmNBLVVJNUNlcEpfemJrWjRSaXQxdFlqcEVJTmdVbWpIWFFOTE8wZS0wUXJ5LUtWV2RB?oc=5",
-    "addedDate": "2026-12-08"
-  },
-  {
-    "id": "wg-163",
-    "title": "【宮崎行ったら絶対買って！】レトロ可愛い「青島ういろう」は唯一無二のむちむち食感｜宮崎県のお土産",
-    "category": "souvenir",
-    "region": "宮崎市・縣央",
-    "summary": "每日自動彙整自「TABIZINE」之宮崎伴手禮與土產最新網頁情報（刊載日 2024-02-23）。",
-    "highlights": "TABIZINE｜自動彙整最新情報",
-    "source": "TABIZINE",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5aMDFtWWNWbmFOQkprM1FOckFFZEtGVkZiaTZ2akFYQ1YzZmpDbmdZT19RSEl2XzZjbUNCUUs1S0JfTVh6V3MxOURjRQ?oc=5",
-    "addedDate": "2026-12-08"
-  },
-  {
-    "id": "wg-164",
-    "title": "番路柿果子脆片飄香日本 正式進軍宮崎機場伴手禮等通路",
-    "category": "souvenir",
-    "region": "宮崎市・縣央",
-    "summary": "每日自動彙整自「Yahoo新聞」之宮崎伴手禮與土產最新網頁情報（刊載日 2026-08-29）。",
-    "highlights": "Yahoo新聞｜自動彙整最新情報",
-    "source": "Yahoo新聞",
-    "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQb2VqdVFBNVVtRjVPYTBqRnZ3aVpsX3RUNHltMjJWazdlWFVwZ0xkUzJGcWw3OGUzZ0o0WjBQbWRfZFdpYU9DVjlMQWNBdW5wSldUc0hXUDR6T01mOHV1Q19TalBCdWY4Q3VMSlU4eVBHc3E3VEIyQlZvRl82aWhxUEVMUWVWN2tpZjdzZ0hZM0lBTGhYLV84QkQ4M0d1dU9USzJCZVVZTWNFcUxyUlhPS1lKVE05UnhIbDQ1YUtoWDVaMUlyRjlQcVl3bVB4VjFBOVg3MG9hbkE2emt0eWpUVzRmWjd6azI1TENfN291enRZS0xYLTNXN2Y4VTc3TFFYcV9rMGhnY3lPVlplVXhsOEZXTVpER0h5aDRjU3VkUXFkZVBiWTBKZm5sbF9hQmEzYzVRSDNGZE1XblpVdGQ0bHdPZDE5azZ0UWpxVkVHOXFBS3gxTUJDeWNVX2hTREQ1dThLVnFKd3JOVFNmWnZvWmFaVkQ5a3BvN0paeG8xME4?oc=5",
-    "addedDate": "2026-12-09"
-  },
-  {
-    "id": "wg-165",
-    "title": "【 日本宮崎】2023推薦景點、交通、行程懶人包：必去青島神社/日南海岸",
-    "category": "travel",
-    "region": "日南・串間",
-    "summary": "每日自動彙整自「美奈子的微旅行」之宮崎旅遊景點最新網頁情報（刊載日 2019-07-24）。",
-    "highlights": "美奈子的微旅行｜自動彙整最新情報",
-    "source": "美奈子的微旅行",
-    "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE83UG1NTW9ZOU1nSHVKREJDcFhOeVh0enRVMWpRYlpXdVVEa2dPdDU4Z0d1ZGoyUXFTRzVraHgxMk8?oc=5",
-    "addedDate": "2026-12-09"
-  },
-  {
     "id": "wg-166",
     "title": "日本南九州三縣聯手推旅遊募集 分享私房景點、旅行故事抽宮崎來回機票",
     "category": "travel",
@@ -1318,5 +1252,71 @@
     "source": "ELLE",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zNEFkNFRfc0xPNmpyRl9SRTg2R1dVT1l5aWJHUWJIc1J3bXJQUFU4RGVReUN4NVpnMVZVazB2ZFc5Z1hPTG1WR2gxZ01JdTJXU1VuSWZ4WjZvWmxNcTJHQnlpSU1QMzhh?oc=5",
     "addedDate": "2026-12-26"
+  },
+  {
+    "id": "wg-270",
+    "title": "南九州原來這麼SUGOI！Instagram照片募集活動登場分享旅遊回憶抽宮崎機票| 熱門亮點| 商情",
+    "category": "travel",
+    "region": "全宮崎縣",
+    "summary": "每日自動彙整自「經濟日報」之宮崎旅遊景點最新網頁情報（刊載日 2026-11-02）。",
+    "highlights": "經濟日報｜自動彙整最新情報",
+    "source": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tamY3Q0FSV1RuNVQ2dzB2X21uT3NWcG9KeVN4Z1p2ZDg3R19UM3hleWd6NDItdHBZMHEzVHIyZWtycWozb1NMcExQZUNkUVJSNEU1bHhWZW5EZw?oc=5",
+    "addedDate": "2026-12-27"
+  },
+  {
+    "id": "wg-271",
+    "title": "鹿兒島、宮崎聯手推廣南國深度旅遊魅力- 玩天下",
+    "category": "travel",
+    "region": "全宮崎縣",
+    "summary": "每日自動彙整自「觸mii」之宮崎旅遊景點最新網頁情報（刊載日 2026-07-29）。",
+    "highlights": "觸mii｜自動彙整最新情報",
+    "source": "觸mii",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYbFp2dHVNbnh5OVlBVU5rb3NOdXJDb1FYenZLOTE2aXN0Z2J2YWR3YVQ4ZzN6VXFFLWk2LUg1dzZFeUFJVjhLWmxJbld2aWhueVBoelgza1hCMFB2RFI5dURuRkNCYTV6emlMZA?oc=5",
+    "addedDate": "2026-12-27"
+  },
+  {
+    "id": "wg-272",
+    "title": "台中攜手日本九州拓展商機！宮崎姊妹市串聯工商訪團 半導體、新創與觀光成合作焦點",
+    "category": "shopping",
+    "region": "全宮崎縣",
+    "summary": "每日自動彙整自「PChome Online 新聞」之宮崎購物商圈最新網頁情報（刊載日 2026-12-04）。",
+    "highlights": "PChome Online 新聞｜自動彙整最新情報",
+    "source": "PChome Online 新聞",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPODZaR1hXRjF6OEpFbFQ3YVp2a0pRblh5aHNNWTJXaGlMaFVibF84QVd0N1c3ZHZfcERKNlRiY1RINERDZEZSbjd6V1BjS0pUME0xS1d6UHNpQUMxNjlkYzVTNE1wei1lNFpSZ0tQLU45SzFWSGRxNHdHLUdxc2g4WEMxb1lRYWRF?oc=5",
+    "addedDate": "2026-12-27"
+  },
+  {
+    "id": "wg-273",
+    "title": "台日友好合作！東森購物、宮崎電視首度聯手 推廣魅力商品給兩地消費者",
+    "category": "shopping",
+    "region": "全宮崎縣",
+    "summary": "每日自動彙整自「ETtoday新聞雲」之宮崎購物商圈最新網頁情報（刊載日 2020-01-16）。",
+    "highlights": "ETtoday新聞雲｜自動彙整最新情報",
+    "source": "ETtoday新聞雲",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WLXVhekpjZ2NVbTk0a1R6WTFmWGdvWnVSMmRyZkp2T3JVVm80aGR4aFc0TldBa0tRNWJORWhhcFNSaERkbWZCdVVUb0NGNm96QldYZjMycTlOa0FHR0HSAUtBVV95cUxNYXNXdVBjQ3hKeHhrWFpadXZVMVBYREF2YlQyeEFqaE52N08zUWRVSEYzVmZNN2MzcTlzcXhHUnhwbEhUXzB6aEFmNTQ?oc=5",
+    "addedDate": "2026-12-27"
+  },
+  {
+    "id": "wg-274",
+    "title": "熊本強震》熱門景點高千穗峽震出落石 急撤遊客 遊船暫停至7／31",
+    "category": "travel",
+    "region": "高千穗町",
+    "summary": "每日自動彙整自「中時新聞網」之宮崎旅遊景點最新網頁情報（刊載日 2026-07-29）。",
+    "highlights": "中時新聞網｜自動彙整最新情報",
+    "source": "中時新聞網",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uVDFXWE5KeXVDR3A0X3JuMXFVTzRXbWFhaVI2aEpvOTlVcGtTUzRXRmNsckpqOEgyWmNTWGRsTzE4SlU0UHNDTmNibFUwUlpXcE1iZkI4dllQc1RlSUV3dDZTdUhtZDhIWEZJMk9n?oc=5",
+    "addedDate": "2026-12-27"
+  },
+  {
+    "id": "wg-275",
+    "title": "熊本地震｜宮崎高千穗峽山崩落石 遊客禁入划船觀光暫停至31日",
+    "category": "travel",
+    "region": "高千穗町",
+    "summary": "每日自動彙整自「singtao.ca」之宮崎旅遊景點最新網頁情報（刊載日 2026-07-29）。",
+    "highlights": "singtao.ca｜自動彙整最新情報",
+    "source": "singtao.ca",
+    "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxONFVhRVR2TlRUY3dvUF9DSVBjQ0pHN0V3MFlzNzRFVU9lTjZ1TnBKLVIzcGlFSWNUeFJFRllfTDRaaDRBaFJ2V2hHOG1hQ3JnMkZiXzYxSWF3emhKSXRTRUMtNlA4RHdIVy1ObE9XeXp0dC1OdzdPeFRxTFk5LUd3TjZ2cXUxcDhseEcwMXhRc1l4QlJOcmtkOXBCTUhaVVV3Wi04SjUwdDR6SkhxNE9VRE4yMDhTdGxzdzFIVU9yVXIzNHRjLUdnczdJY3U4UXE4NEMtd1k3U25oQk5La3BDNzV5MDRReVF3WDdsd3Iwam9wVmt5X3FsN3JhS0pubW9veFhvUGtad05DN2YwM0lpS1lsX05OSXFmaVRlaWZrYjBxbGJ6dTZKSkQ5bDZEeVJTTjNfaVpwZkJFa3VlY2VXNTQ4QkxuSXdZcjJDN2U4OHZWd2lQanpQU2JjQXJIMFRhSzVTenVzUDExWGUwRDRpX0tXdExESVV2ZVh6bFF3QlpzTUtwbDVjbnhELUZxOE9XcXppSUt3SjVONjl3N1JuMTM3RVFHUdIBigFBVV95cUxPRGJTaDltNlpIR29vWXBNd0hrc3BPUzc4Z0d5Y3dvaURIbFE0S014YU9hMV9xREh3YkJUT2w0OURUR29rOHRJckN2bkYyYm80NGU2emtZM093M255LUQ4WDZBZXZpbTFEcDM1MXhnLVNGMnQwa0FTSnlUbzBiXzVWb2N4N0Ric3lUM3c?oc=5",
+    "addedDate": "2026-12-27"
   }
 ]
