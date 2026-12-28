@@ -7188,11 +7188,13 @@
       "宮崎 紀念品 土產",
       "宮崎空港 お土産 グルメ",
       "宮崎 機場 伴手禮",
-      "宮崎 起司饅頭 甜點 伴手禮"
+      "宮崎 起司饅頭 甜點 伴手禮",
+      "高千穂 お土産 グルメ"
     ],
     "tags": [
       "shopping",
-      "karamen"
+      "karamen",
+      "takachiho"
     ]
   },
   {
@@ -7272,11 +7274,13 @@
     "queries": [
       "宮崎 お土産 おすすめ",
       "宮崎 お土産 ランキング",
-      "宮崎空港 お土産 グルメ"
+      "宮崎空港 お土産 グルメ",
+      "高千穂 お土産 グルメ"
     ],
     "tags": [
       "shopping",
-      "karamen"
+      "karamen",
+      "takachiho"
     ]
   },
   {
@@ -9396,7 +9400,8 @@
     "published": "4 個月前",
     "queries": [
       "宮崎 自由行 攻略",
-      "宮崎 自駕 旅遊"
+      "宮崎 自駕 旅遊",
+      "宮崎 旅遊 2025"
     ],
     "tags": [
       "drive"
@@ -12945,13 +12950,15 @@
     "published": "6 天前",
     "queries": [
       "宮崎空港 お土産 グルメ",
-      "延岡 辛麵 南蠻雞 旅遊"
+      "延岡 辛麵 南蠻雞 旅遊",
+      "高千穂 お土産 グルメ"
     ],
     "tags": [
       "shopping",
       "hyuga",
       "karamen",
-      "nanban"
+      "nanban",
+      "takachiho"
     ]
   },
   {
@@ -13842,7 +13849,8 @@
     "length": "22:51",
     "published": "1 天前",
     "queries": [
-      "宮崎 4天3夜 行程"
+      "宮崎 4天3夜 行程",
+      "宮崎 旅遊 2025"
     ],
     "tags": [
       "drive"
@@ -15116,5 +15124,95 @@
     "tags": [
       "shopping"
     ]
+  },
+  {
+    "id": "cY8KEI7RgtY",
+    "title": "夏の阿蘇•高千穂へ🎐｜1泊2日の週末旅🐴絶景とグルメを楽しむ宮崎•熊本旅行vlog⛰️",
+    "channel": "asnilg",
+    "views": "觀看次數：520次",
+    "length": "10:22",
+    "published": "11 天前",
+    "queries": [
+      "高千穂 お土産 グルメ"
+    ],
+    "tags": [
+      "shopping",
+      "takachiho",
+      "karamen"
+    ]
+  },
+  {
+    "id": "q9C8r7Vozqc",
+    "title": "[宮崎グルメ] レトロ焼肉屋さんはサラリーマンで大賑わい！スタミナ定食が美味いボリュームも満点！☆宮崎県高千穂町",
+    "channel": "熊本を旅やグルメ応援する!!おんがくの森",
+    "views": "觀看次數：826次",
+    "length": "8:10",
+    "published": "1 年前",
+    "queries": [
+      "高千穂 お土産 グルメ"
+    ],
+    "tags": [
+      "shopping",
+      "takachiho",
+      "beef",
+      "karamen"
+    ]
+  },
+  {
+    "id": "C_PK59eFeHs",
+    "title": "竹内朱莉のほろよい書道旅 ：前編　宮崎酒造店",
+    "channel": "美酒巡礼 [クラ!プロ]",
+    "views": "觀看次數：1,053次",
+    "length": "13:43",
+    "published": "2 天前",
+    "queries": [
+      "宮崎 焼酎 霧島 工場"
+    ],
+    "tags": [
+      "shopping",
+      "west_kirishima"
+    ]
+  },
+  {
+    "id": "Cl1vR-PHx2I",
+    "title": "【アル中】霧島全種を飲み比べ！【芋焼酎】【いい酒】【送ってくれた人ありがとう！】",
+    "channel": "アル兄チャンネル",
+    "views": "觀看次數：22,610次",
+    "length": "29:22",
+    "published": "2 年前",
+    "queries": [
+      "宮崎 焼酎 霧島 工場"
+    ],
+    "tags": [
+      "shopping",
+      "west_kirishima"
+    ]
+  },
+  {
+    "id": "_OJ_U7Pqpes",
+    "title": "【飲み比べ】霧島シリーズどれが一番美味しいの？【芋焼酎】",
+    "channel": "Twin Glass",
+    "views": "觀看次數：22,242次",
+    "length": "18:17",
+    "published": "6 年前",
+    "queries": [
+      "宮崎 焼酎 霧島 工場"
+    ],
+    "tags": [
+      "shopping",
+      "west_kirishima"
+    ]
+  },
+  {
+    "id": "eqgk_YQahzM",
+    "title": "選挙最終日 宮崎をどげんかせんといかん！",
+    "channel": "そのまんま宮崎",
+    "views": "觀看次數：130,449次",
+    "length": "18:31",
+    "published": "1 天前",
+    "queries": [
+      "宮崎 旅遊 2026"
+    ],
+    "tags": []
   }
 ]
