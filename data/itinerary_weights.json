@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29",
-  "ytCount": 968,
+  "updatedAt": "2026-12-30",
+  "ytCount": 971,
   "webCount": 120,
   "topBoosted": [
     {
@@ -58,8 +58,8 @@
     "buzzScore": 99
   },
   "topShop": {
-    "id": "s-1",
-    "name": "みやざき物産館 KONNE",
+    "id": "s-2",
+    "name": "AMU PLAZA 宮崎・ひむかきらめき市場",
     "buzzScore": 99
   },
   "topSpecialty": {
@@ -191,7 +191,7 @@
       "recentYtHits": 11,
       "webHits": 0,
       "buzzScore": 80,
-      "scoreDelta": 1,
+      "scoreDelta": 0,
       "weight": 1.11,
       "tier": "A 熱門主力",
       "baseStayMin": 45,
@@ -225,9 +225,9 @@
       "area": "高千穗町",
       "ytHits": 95,
       "recentYtHits": 36,
-      "webHits": 7,
+      "webHits": 8,
       "buzzScore": 99,
-      "scoreDelta": 1,
+      "scoreDelta": 0,
       "weight": 1.28,
       "tier": "S 核心必訪",
       "baseStayMin": 150,
@@ -317,7 +317,7 @@
       "recentYtHits": 41,
       "webHits": 6,
       "buzzScore": 99,
-      "scoreDelta": 1,
+      "scoreDelta": 0,
       "weight": 1.28,
       "tier": "S 核心必訪",
       "baseStayMin": 90,
@@ -353,7 +353,7 @@
       "recentYtHits": 11,
       "webHits": 0,
       "buzzScore": 73,
-      "scoreDelta": 1,
+      "scoreDelta": 0,
       "weight": 1.05,
       "tier": "A 熱門主力",
       "baseStayMin": 70,
@@ -407,7 +407,7 @@
       "recentYtHits": 8,
       "webHits": 0,
       "buzzScore": 60,
-      "scoreDelta": 1,
+      "scoreDelta": 0,
       "weight": 0.93,
       "tier": "B 深度精選",
       "baseStayMin": 70,
@@ -443,7 +443,7 @@
       "recentYtHits": 1,
       "webHits": 0,
       "buzzScore": 59,
-      "scoreDelta": 1,
+      "scoreDelta": 0,
       "weight": 0.92,
       "tier": "B 深度精選",
       "baseStayMin": 70,
@@ -461,7 +461,7 @@
       "recentYtHits": 24,
       "webHits": 3,
       "buzzScore": 98,
-      "scoreDelta": 1,
+      "scoreDelta": 0,
       "weight": 1.27,
       "tier": "S 核心必訪",
       "baseStayMin": 80,
@@ -477,7 +477,7 @@
       "area": "宮崎市",
       "ytHits": 70,
       "recentYtHits": 13,
-      "webHits": 41,
+      "webHits": 40,
       "buzzScore": 99,
       "scoreDelta": 0,
       "weight": 1.28,
@@ -495,7 +495,7 @@
       "area": "宮崎市",
       "ytHits": 48,
       "recentYtHits": 10,
-      "webHits": 24,
+      "webHits": 23,
       "buzzScore": 70,
       "scoreDelta": 0,
       "weight": 1,
@@ -519,9 +519,9 @@
       "rank": 2,
       "id": "f-5",
       "name": "橘通り ミヤチク APAS",
-      "buzzScore": 95,
+      "buzzScore": 96,
       "ytHits": 29,
-      "webHits": 28
+      "webHits": 29
     },
     {
       "rank": 3,
@@ -567,9 +567,9 @@
       "rank": 8,
       "id": "f-4",
       "name": "千穂の家 元祖流しそうめん",
-      "buzzScore": 69,
+      "buzzScore": 70,
       "ytHits": 8,
-      "webHits": 0
+      "webHits": 1
     },
     {
       "rank": 9,
@@ -607,19 +607,19 @@
   "shopRanking": [
     {
       "rank": 1,
-      "id": "s-1",
-      "name": "みやざき物産館 KONNE",
-      "buzzScore": 99,
-      "ytHits": 44,
-      "webHits": 22
-    },
-    {
-      "rank": 2,
       "id": "s-2",
       "name": "AMU PLAZA 宮崎・ひむかきらめき市場",
       "buzzScore": 99,
-      "ytHits": 40,
-      "webHits": 4
+      "ytHits": 42,
+      "webHits": 3
+    },
+    {
+      "rank": 2,
+      "id": "s-1",
+      "name": "みやざき物産館 KONNE",
+      "buzzScore": 98,
+      "ytHits": 44,
+      "webHits": 21
     },
     {
       "rank": 3,
@@ -821,9 +821,9 @@
       "rank": 7,
       "id": "sv-4",
       "name": "高千穗「夜神樂面具擺飾」・神樂鈴＆夫婦杉御守",
-      "buzzScore": 86,
+      "buzzScore": 85,
       "ytHits": 12,
-      "webHits": 3
+      "webHits": 2
     },
     {
       "rank": 8,
