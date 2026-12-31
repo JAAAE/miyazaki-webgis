@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "ytCount": 971,
   "webCount": 120,
   "topBoosted": [
@@ -58,8 +58,8 @@
     "buzzScore": 99
   },
   "topShop": {
-    "id": "s-2",
-    "name": "AMU PLAZA 宮崎・ひむかきらめき市場",
+    "id": "s-1",
+    "name": "みやざき物産館 KONNE",
     "buzzScore": 99
   },
   "topSpecialty": {
@@ -81,7 +81,7 @@
       "area": "宮崎市",
       "ytHits": 87,
       "recentYtHits": 26,
-      "webHits": 7,
+      "webHits": 8,
       "buzzScore": 70,
       "scoreDelta": 0,
       "weight": 1,
@@ -225,7 +225,7 @@
       "area": "高千穗町",
       "ytHits": 95,
       "recentYtHits": 36,
-      "webHits": 8,
+      "webHits": 7,
       "buzzScore": 99,
       "scoreDelta": 0,
       "weight": 1.28,
@@ -477,7 +477,7 @@
       "area": "宮崎市",
       "ytHits": 70,
       "recentYtHits": 13,
-      "webHits": 40,
+      "webHits": 41,
       "buzzScore": 99,
       "scoreDelta": 0,
       "weight": 1.28,
@@ -495,7 +495,7 @@
       "area": "宮崎市",
       "ytHits": 48,
       "recentYtHits": 10,
-      "webHits": 23,
+      "webHits": 24,
       "buzzScore": 70,
       "scoreDelta": 0,
       "weight": 1,
@@ -519,9 +519,9 @@
       "rank": 2,
       "id": "f-5",
       "name": "橘通り ミヤチク APAS",
-      "buzzScore": 96,
+      "buzzScore": 95,
       "ytHits": 29,
-      "webHits": 29
+      "webHits": 28
     },
     {
       "rank": 3,
@@ -535,7 +535,7 @@
       "rank": 4,
       "id": "f-10",
       "name": "フルーツ大野",
-      "buzzScore": 85,
+      "buzzScore": 84,
       "ytHits": 7,
       "webHits": 2
     },
@@ -581,19 +581,19 @@
     },
     {
       "rank": 10,
+      "id": "f-7",
+      "name": "丸万焼鳥 本店",
+      "buzzScore": 61,
+      "ytHits": 18,
+      "webHits": 2
+    },
+    {
+      "rank": 11,
       "id": "f-1",
       "name": "お食事の店 直ちゃん",
       "buzzScore": 61,
       "ytHits": 14,
       "webHits": 0
-    },
-    {
-      "rank": 11,
-      "id": "f-7",
-      "name": "丸万焼鳥 本店",
-      "buzzScore": 60,
-      "ytHits": 18,
-      "webHits": 1
     },
     {
       "rank": 12,
@@ -607,6 +607,14 @@
   "shopRanking": [
     {
       "rank": 1,
+      "id": "s-1",
+      "name": "みやざき物産館 KONNE",
+      "buzzScore": 99,
+      "ytHits": 44,
+      "webHits": 22
+    },
+    {
+      "rank": 2,
       "id": "s-2",
       "name": "AMU PLAZA 宮崎・ひむかきらめき市場",
       "buzzScore": 99,
@@ -614,20 +622,12 @@
       "webHits": 3
     },
     {
-      "rank": 2,
-      "id": "s-1",
-      "name": "みやざき物産館 KONNE",
-      "buzzScore": 98,
-      "ytHits": 44,
-      "webHits": 21
-    },
-    {
       "rank": 3,
       "id": "s-5",
       "name": "宮崎九重葛機場 2F 伴手禮大街",
       "buzzScore": 96,
       "ytHits": 23,
-      "webHits": 6
+      "webHits": 7
     },
     {
       "rank": 4,
@@ -641,9 +641,9 @@
       "rank": 5,
       "id": "s-3",
       "name": "宮崎山形屋（百貨地下銘菓街）",
-      "buzzScore": 81,
+      "buzzScore": 80,
       "ytHits": 7,
-      "webHits": 2
+      "webHits": 1
     },
     {
       "rank": 6,
@@ -707,9 +707,9 @@
       "rank": 3,
       "id": "sp-9",
       "name": "宮崎地頭雞炭火燒（真空常溫包）",
-      "buzzScore": 88,
+      "buzzScore": 89,
       "ytHits": 14,
-      "webHits": 1
+      "webHits": 2
     },
     {
       "rank": 4,
@@ -821,9 +821,9 @@
       "rank": 7,
       "id": "sv-4",
       "name": "高千穗「夜神樂面具擺飾」・神樂鈴＆夫婦杉御守",
-      "buzzScore": 85,
+      "buzzScore": 86,
       "ytHits": 12,
-      "webHits": 2
+      "webHits": 3
     },
     {
       "rank": 8,
